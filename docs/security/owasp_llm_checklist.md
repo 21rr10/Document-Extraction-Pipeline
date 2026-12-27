@@ -1,0 +1,10 @@
+# OWASP LLM Top 10 Verification Checklist
+
+| Risk ID | Threat | Implemented Control | Primary Module(s) & Test(s) |
+| :--- | :--- | :--- | :--- |
+| **LLM01** | Prompt Injection | Randomized XML boundary tags (`<untrusted_doc_<hex>>`), breakout tag escaping, explicit system framing treating content as data only, and deterministic downstream validation | `src/docpipe/services/chunking.py`, `src/docpipe/adapters/llm/prompt_registry.py`, `tests/unit/test_extraction_service.py`, `datasets/fixtures/adversarial/adv_prompt_injection.pdf` |
+| **LLM02** | Sensitive Information Disclosure | Synthetic/PII-free corpus in git, default-on `structlog` & trace PII/secret redactor scrubbing API keys, emails, SSNs, and card numbers | `src/docpipe/adapters/telemetry/pii_redactor.py`, `src/docpipe/adapters/telemetry/structlog_cfg.py`, `tests/unit/test_telemetry_alerts.py` |
+| **LLM03** | Supply Chain | Locked `uv.lock`, permissive OSS defaults (`pypdfium2`, `pdfplumber`, `Docling` MIT), `gitleaks` pre-commit hook | `uv.lock`, `.pre-commit-config.yaml`, `docs/adr/0002-zero-cost-stack.md` |
+| **LLM05** | Improper Output Handling | Strict Pydantic v2 `frozen=True` + `extra="forbid"` decoding, `Decimal`-only math invariants, exact numeric grounding (no fuzzy digits), append-only SQLite audit triggers | `src/docpipe/domain/rules/`, `src/docpipe/services/grounding.py`, `src/docpipe/adapters/persistence/migrations/001_initial.sql`, `tests/property/test_validation_fuzz.py` |
+| **LLM06** | Excessive Agency | Pipeline performs zero autonomous writes to downstream ERPs/external APIs; human-in-the-loop gate required for ungrounded/failed documents | `src/docpipe/services/confidence.py`, `src/docpipe/services/review_service.py`, `tests/unit/test_hitl_review.py` |
+| **LLM10** | Unbounded Consumption | Pre-flight `BudgetGuard` kill-switch, sliding-window RPM/TPM/RPD `RateLimiter`, 3-state `CircuitBreaker`, `MAX_TOKENS` bounded split depth, ingestion file-size & page-count caps | `src/docpipe/adapters/llm/budget_guard.py`, `src/docpipe/adapters/llm/rate_limiter.py`, `src/docpipe/services/ingestion.py`, `tests/contract/test_extractor_contract.py` |

@@ -1,0 +1,30 @@
+services:
+  api:
+    build: .
+    container_name: docpipe-api
+    environment:
+      DOCPIPE_BILLING_MODE: ${DOCPIPE_BILLING_MODE:-free_tier}
+      DOCPIPE_MAX_MONTHLY_USD: ${DOCPIPE_MAX_MONTHLY_USD:-0.00}
+      DOCPIPE_LOG_REDACT: "true"
+      GEMINI_API_KEY: ${GEMINI_API_KEY:-}
+    ports:
+      - "127.0.0.1:8000:8000"
+    volumes:
+      - docpipe_data:/app/data
+    command: ["uvicorn", "docpipe.api.app:create_app", "--factory", "--host", "0.0.0.0", "--port", "8000"]
+    restart: unless-stopped
+
+  hitl:
+    build: .
+    container_name: docpipe-hitl
+    environment:
+      DOCPIPE_API_URL: http://api:8000
+    ports:
+      - "127.0.0.1:8501:8501"
+    depends_on:
+      - api
+    command: ["streamlit", "run", "/app/.venv/lib/python3.12/site-packages/docpipe/hitl/app.py", "--server.address=0.0.0.0", "--server.port=8501"]
+    restart: unless-stopped
+
+volumes:
+  docpipe_data:
