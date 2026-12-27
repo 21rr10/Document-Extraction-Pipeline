@@ -1,0 +1,35 @@
+# Default deterministic triage routing policy.
+# Tune parser/model tier assignments here without modifying Python code.
+multipage_chunk_threshold: 8
+
+rules:
+  DIGITAL_SIMPLE:
+    parser: pypdfium_fast
+    model_tier: TIER_1
+    chunking: single_call
+    enable_deskew: false
+  DIGITAL_COMPLEX_TABLE:
+    parser: docling
+    model_tier: TIER_2
+    chunking: page_window_overlap
+    enable_deskew: false
+  SCANNED_CLEAN:
+    parser: docling
+    model_tier: TIER_1
+    chunking: single_call
+    enable_deskew: true
+  SCANNED_DEGRADED:
+    parser: gemini_vlm_direct
+    model_tier: TIER_2
+    chunking: single_call
+    enable_deskew: true
+  HANDWRITTEN_SUSPECTED:
+    parser: gemini_vlm_direct
+    model_tier: TIER_2
+    chunking: single_call
+    enable_deskew: true
+  MULTI_FORMAT_OFFICE:
+    parser: docling
+    model_tier: TIER_1
+    chunking: single_call
+    enable_deskew: false
