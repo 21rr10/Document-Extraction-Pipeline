@@ -1,0 +1,240 @@
+{
+  "$defs": {
+    "Money": {
+      "additionalProperties": false,
+      "description": "Immutable, exact-precision monetary value bound to an ISO-4217 currency.",
+      "properties": {
+        "amount": {
+          "anyOf": [
+            {
+              "type": "number"
+            },
+            {
+              "type": "string"
+            }
+          ],
+          "title": "Amount"
+        },
+        "currency": {
+          "maxLength": 3,
+          "minLength": 3,
+          "pattern": "^[A-Z]{3}$",
+          "title": "Currency",
+          "type": "string"
+        }
+      },
+      "required": [
+        "amount",
+        "currency"
+      ],
+      "title": "Money",
+      "type": "object"
+    },
+    "ScaleUnit": {
+      "description": "Reporting scale multiplier for financial statements.",
+      "enum": [
+        "UNITS",
+        "THOUSANDS",
+        "MILLIONS",
+        "BILLIONS"
+      ],
+      "title": "ScaleUnit",
+      "type": "string"
+    },
+    "StatementLineItem": {
+      "additionalProperties": false,
+      "description": "Single row inside a financial statement section.",
+      "properties": {
+        "amount": {
+          "$ref": "#/$defs/Money"
+        },
+        "is_total": {
+          "default": false,
+          "title": "Is Total",
+          "type": "boolean"
+        },
+        "label": {
+          "minLength": 1,
+          "title": "Label",
+          "type": "string"
+        },
+        "page_number": {
+          "minimum": 1,
+          "title": "Page Number",
+          "type": "integer"
+        },
+        "prior_period_amount": {
+          "anyOf": [
+            {
+              "$ref": "#/$defs/Money"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null
+        },
+        "section": {
+          "minLength": 1,
+          "title": "Section",
+          "type": "string"
+        }
+      },
+      "required": [
+        "section",
+        "label",
+        "amount",
+        "page_number"
+      ],
+      "title": "StatementLineItem",
+      "type": "object"
+    },
+    "StatementType": {
+      "description": "Supported financial statement types.",
+      "enum": [
+        "BALANCE_SHEET",
+        "INCOME_STATEMENT",
+        "CASH_FLOW",
+        "BANK_STATEMENT"
+      ],
+      "title": "StatementType",
+      "type": "string"
+    }
+  },
+  "additionalProperties": false,
+  "description": "Version 1 contract for extracted Financial Statements.",
+  "properties": {
+    "currency": {
+      "maxLength": 3,
+      "minLength": 3,
+      "pattern": "^[A-Z]{3}$",
+      "title": "Currency",
+      "type": "string"
+    },
+    "entity_name": {
+      "minLength": 1,
+      "title": "Entity Name",
+      "type": "string"
+    },
+    "line_items": {
+      "default": [],
+      "items": {
+        "$ref": "#/$defs/StatementLineItem"
+      },
+      "title": "Line Items",
+      "type": "array"
+    },
+    "net_income": {
+      "anyOf": [
+        {
+          "$ref": "#/$defs/Money"
+        },
+        {
+          "type": "null"
+        }
+      ],
+      "default": null
+    },
+    "page_count": {
+      "minimum": 1,
+      "title": "Page Count",
+      "type": "integer"
+    },
+    "period_end": {
+      "format": "date",
+      "title": "Period End",
+      "type": "string"
+    },
+    "period_start": {
+      "anyOf": [
+        {
+          "format": "date",
+          "type": "string"
+        },
+        {
+          "type": "null"
+        }
+      ],
+      "default": null,
+      "title": "Period Start"
+    },
+    "rounding_note": {
+      "anyOf": [
+        {
+          "type": "string"
+        },
+        {
+          "type": "null"
+        }
+      ],
+      "default": null,
+      "title": "Rounding Note"
+    },
+    "scale_unit": {
+      "$ref": "#/$defs/ScaleUnit",
+      "default": "UNITS"
+    },
+    "schema_version": {
+      "default": "financial_statement_v1",
+      "pattern": "^financial_statement_v1$",
+      "title": "Schema Version",
+      "type": "string"
+    },
+    "statement_type": {
+      "$ref": "#/$defs/StatementType"
+    },
+    "total_assets": {
+      "anyOf": [
+        {
+          "$ref": "#/$defs/Money"
+        },
+        {
+          "type": "null"
+        }
+      ],
+      "default": null
+    },
+    "total_equity": {
+      "anyOf": [
+        {
+          "$ref": "#/$defs/Money"
+        },
+        {
+          "type": "null"
+        }
+      ],
+      "default": null
+    },
+    "total_liabilities": {
+      "anyOf": [
+        {
+          "$ref": "#/$defs/Money"
+        },
+        {
+          "type": "null"
+        }
+      ],
+      "default": null
+    },
+    "total_revenue": {
+      "anyOf": [
+        {
+          "$ref": "#/$defs/Money"
+        },
+        {
+          "type": "null"
+        }
+      ],
+      "default": null
+    }
+  },
+  "required": [
+    "statement_type",
+    "entity_name",
+    "period_end",
+    "currency",
+    "page_count"
+  ],
+  "title": "FinancialStatementV1",
+  "type": "object"
+}

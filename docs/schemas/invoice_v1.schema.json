@@ -1,0 +1,247 @@
+{
+  "$defs": {
+    "DocumentKind": {
+      "description": "Supported commercial invoice / order subtypes.",
+      "enum": [
+        "INVOICE",
+        "PURCHASE_ORDER",
+        "CREDIT_NOTE"
+      ],
+      "title": "DocumentKind",
+      "type": "string"
+    },
+    "InvoiceLineItem": {
+      "additionalProperties": false,
+      "description": "Single line item on an invoice or purchase order.",
+      "properties": {
+        "description": {
+          "minLength": 1,
+          "title": "Description",
+          "type": "string"
+        },
+        "discount": {
+          "anyOf": [
+            {
+              "$ref": "#/$defs/Money"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null
+        },
+        "line_number": {
+          "minimum": 1,
+          "title": "Line Number",
+          "type": "integer"
+        },
+        "line_total": {
+          "$ref": "#/$defs/Money"
+        },
+        "quantity": {
+          "anyOf": [
+            {
+              "type": "number"
+            },
+            {
+              "type": "string"
+            }
+          ],
+          "title": "Quantity"
+        },
+        "tax_rate": {
+          "anyOf": [
+            {
+              "type": "number"
+            },
+            {
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Tax Rate"
+        },
+        "unit_price": {
+          "$ref": "#/$defs/Money"
+        }
+      },
+      "required": [
+        "line_number",
+        "description",
+        "quantity",
+        "unit_price",
+        "line_total"
+      ],
+      "title": "InvoiceLineItem",
+      "type": "object"
+    },
+    "Money": {
+      "additionalProperties": false,
+      "description": "Immutable, exact-precision monetary value bound to an ISO-4217 currency.",
+      "properties": {
+        "amount": {
+          "anyOf": [
+            {
+              "type": "number"
+            },
+            {
+              "type": "string"
+            }
+          ],
+          "title": "Amount"
+        },
+        "currency": {
+          "maxLength": 3,
+          "minLength": 3,
+          "pattern": "^[A-Z]{3}$",
+          "title": "Currency",
+          "type": "string"
+        }
+      },
+      "required": [
+        "amount",
+        "currency"
+      ],
+      "title": "Money",
+      "type": "object"
+    }
+  },
+  "additionalProperties": false,
+  "description": "Version 1 contract for extracted Invoices and Purchase Orders.",
+  "properties": {
+    "currency": {
+      "maxLength": 3,
+      "minLength": 3,
+      "pattern": "^[A-Z]{3}$",
+      "title": "Currency",
+      "type": "string"
+    },
+    "customer_name": {
+      "anyOf": [
+        {
+          "type": "string"
+        },
+        {
+          "type": "null"
+        }
+      ],
+      "default": null,
+      "title": "Customer Name"
+    },
+    "document_kind": {
+      "$ref": "#/$defs/DocumentKind",
+      "default": "INVOICE"
+    },
+    "document_number": {
+      "minLength": 1,
+      "title": "Document Number",
+      "type": "string"
+    },
+    "due_date": {
+      "anyOf": [
+        {
+          "format": "date",
+          "type": "string"
+        },
+        {
+          "type": "null"
+        }
+      ],
+      "default": null,
+      "title": "Due Date"
+    },
+    "grand_total": {
+      "$ref": "#/$defs/Money"
+    },
+    "header_discount": {
+      "anyOf": [
+        {
+          "$ref": "#/$defs/Money"
+        },
+        {
+          "type": "null"
+        }
+      ],
+      "default": null
+    },
+    "issue_date": {
+      "format": "date",
+      "title": "Issue Date",
+      "type": "string"
+    },
+    "line_items": {
+      "default": [],
+      "items": {
+        "$ref": "#/$defs/InvoiceLineItem"
+      },
+      "title": "Line Items",
+      "type": "array"
+    },
+    "po_number": {
+      "anyOf": [
+        {
+          "type": "string"
+        },
+        {
+          "type": "null"
+        }
+      ],
+      "default": null,
+      "title": "Po Number"
+    },
+    "schema_version": {
+      "default": "invoice_v1",
+      "pattern": "^invoice_v1$",
+      "title": "Schema Version",
+      "type": "string"
+    },
+    "shipping": {
+      "anyOf": [
+        {
+          "$ref": "#/$defs/Money"
+        },
+        {
+          "type": "null"
+        }
+      ],
+      "default": null
+    },
+    "subtotal": {
+      "$ref": "#/$defs/Money"
+    },
+    "tax_total": {
+      "$ref": "#/$defs/Money"
+    },
+    "vendor_name": {
+      "minLength": 1,
+      "title": "Vendor Name",
+      "type": "string"
+    },
+    "vendor_tax_id": {
+      "anyOf": [
+        {
+          "type": "string"
+        },
+        {
+          "type": "null"
+        }
+      ],
+      "default": null,
+      "title": "Vendor Tax Id"
+    }
+  },
+  "required": [
+    "document_number",
+    "vendor_name",
+    "issue_date",
+    "currency",
+    "subtotal",
+    "tax_total",
+    "grand_total"
+  ],
+  "title": "InvoiceDocumentV1",
+  "type": "object"
+}

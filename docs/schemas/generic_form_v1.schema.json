@@ -1,0 +1,70 @@
+{
+  "$defs": {
+    "FormField": {
+      "additionalProperties": false,
+      "description": "Key-value entry extracted from a generic or scanned form.",
+      "properties": {
+        "is_handwritten": {
+          "default": false,
+          "title": "Is Handwritten",
+          "type": "boolean"
+        },
+        "key": {
+          "minLength": 1,
+          "title": "Key",
+          "type": "string"
+        },
+        "page_number": {
+          "minimum": 1,
+          "title": "Page Number",
+          "type": "integer"
+        },
+        "value": {
+          "title": "Value",
+          "type": "string"
+        }
+      },
+      "required": [
+        "key",
+        "value",
+        "page_number"
+      ],
+      "title": "FormField",
+      "type": "object"
+    }
+  },
+  "additionalProperties": false,
+  "description": "Version 1 extensible contract for miscellaneous scanned forms.",
+  "properties": {
+    "fields": {
+      "default": [],
+      "items": {
+        "$ref": "#/$defs/FormField"
+      },
+      "title": "Fields",
+      "type": "array"
+    },
+    "form_title": {
+      "minLength": 1,
+      "title": "Form Title",
+      "type": "string"
+    },
+    "page_count": {
+      "minimum": 1,
+      "title": "Page Count",
+      "type": "integer"
+    },
+    "schema_version": {
+      "default": "generic_form_v1",
+      "pattern": "^generic_form_v1$",
+      "title": "Schema Version",
+      "type": "string"
+    }
+  },
+  "required": [
+    "form_title",
+    "page_count"
+  ],
+  "title": "GenericFormV1",
+  "type": "object"
+}
