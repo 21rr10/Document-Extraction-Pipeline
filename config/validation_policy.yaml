@@ -1,0 +1,8 @@
+# Default deterministic validation policy (pluggable strategy).
+# Switch to strict_zero by setting invoice_rounding_tolerance: "0.00" and statement_rounding_units: 0.
+profile_name: rounding_penny_and_unit_scaled
+invoice_rounding_tolerance: "0.01"
+statement_rounding_units: 1
+tax_rate_min: "0.00"
+tax_rate_max: "0.30"
+auto_approve_threshold: 0.90
