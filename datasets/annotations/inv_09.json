@@ -1,0 +1,58 @@
+{
+  "currency": "USD",
+  "customer_name": "Enterprise Demo Holdings",
+  "document_kind": "INVOICE",
+  "document_number": "INV-INV-009",
+  "due_date": "2026-04-22",
+  "grand_total": {
+    "amount": "1082.65",
+    "currency": "USD"
+  },
+  "header_discount": null,
+  "issue_date": "2026-03-23",
+  "line_items": [
+    {
+      "description": "Synthetic Service Item 01",
+      "discount": null,
+      "line_number": 1,
+      "line_total": {
+        "amount": "207.50",
+        "currency": "USD"
+      },
+      "quantity": "5",
+      "tax_rate": "0.18",
+      "unit_price": {
+        "amount": "41.50",
+        "currency": "USD"
+      }
+    },
+    {
+      "description": "Synthetic Service Item 02",
+      "discount": null,
+      "line_number": 2,
+      "line_total": {
+        "amount": "710.00",
+        "currency": "USD"
+      },
+      "quantity": "4",
+      "tax_rate": "0.18",
+      "unit_price": {
+        "amount": "177.50",
+        "currency": "USD"
+      }
+    }
+  ],
+  "po_number": "PO-79352",
+  "schema_version": "invoice_v1",
+  "shipping": null,
+  "subtotal": {
+    "amount": "917.50",
+    "currency": "USD"
+  },
+  "tax_total": {
+    "amount": "165.15",
+    "currency": "USD"
+  },
+  "vendor_name": "Contoso Cloud Systems",
+  "vendor_tax_id": null
+}

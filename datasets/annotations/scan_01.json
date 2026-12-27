@@ -1,0 +1,103 @@
+{
+  "currency": "EUR",
+  "customer_name": "Enterprise Demo Holdings",
+  "document_kind": "INVOICE",
+  "document_number": "INV-SCAN-001",
+  "due_date": "2026-09-28",
+  "grand_total": {
+    "amount": "4017.20",
+    "currency": "EUR"
+  },
+  "header_discount": null,
+  "issue_date": "2026-08-29",
+  "line_items": [
+    {
+      "description": "Synthetic Service Item 01",
+      "discount": null,
+      "line_number": 1,
+      "line_total": {
+        "amount": "552.75",
+        "currency": "EUR"
+      },
+      "quantity": "3",
+      "tax_rate": "0.10",
+      "unit_price": {
+        "amount": "184.25",
+        "currency": "EUR"
+      }
+    },
+    {
+      "description": "Synthetic Service Item 02",
+      "discount": null,
+      "line_number": 2,
+      "line_total": {
+        "amount": "764.00",
+        "currency": "EUR"
+      },
+      "quantity": "4",
+      "tax_rate": "0.10",
+      "unit_price": {
+        "amount": "191.00",
+        "currency": "EUR"
+      }
+    },
+    {
+      "description": "Synthetic Service Item 03",
+      "discount": null,
+      "line_number": 3,
+      "line_total": {
+        "amount": "729.75",
+        "currency": "EUR"
+      },
+      "quantity": "3",
+      "tax_rate": "0.10",
+      "unit_price": {
+        "amount": "243.25",
+        "currency": "EUR"
+      }
+    },
+    {
+      "description": "Synthetic Service Item 04",
+      "discount": null,
+      "line_number": 4,
+      "line_total": {
+        "amount": "612.50",
+        "currency": "EUR"
+      },
+      "quantity": "5",
+      "tax_rate": "0.10",
+      "unit_price": {
+        "amount": "122.50",
+        "currency": "EUR"
+      }
+    },
+    {
+      "description": "Synthetic Service Item 05",
+      "discount": null,
+      "line_number": 5,
+      "line_total": {
+        "amount": "993.00",
+        "currency": "EUR"
+      },
+      "quantity": "4",
+      "tax_rate": "0.10",
+      "unit_price": {
+        "amount": "248.25",
+        "currency": "EUR"
+      }
+    }
+  ],
+  "po_number": "PO-14705",
+  "schema_version": "invoice_v1",
+  "shipping": null,
+  "subtotal": {
+    "amount": "3652.00",
+    "currency": "EUR"
+  },
+  "tax_total": {
+    "amount": "365.20",
+    "currency": "EUR"
+  },
+  "vendor_name": "Northwind Logistics Ltd",
+  "vendor_tax_id": null
+}

@@ -1,0 +1,73 @@
+{
+  "currency": "GBP",
+  "customer_name": "Enterprise Demo Holdings",
+  "document_kind": "INVOICE",
+  "document_number": "INV-INV-007",
+  "due_date": "2026-05-28",
+  "grand_total": {
+    "amount": "699.50",
+    "currency": "GBP"
+  },
+  "header_discount": null,
+  "issue_date": "2026-04-28",
+  "line_items": [
+    {
+      "description": "Synthetic Service Item 01",
+      "discount": null,
+      "line_number": 1,
+      "line_total": {
+        "amount": "382.50",
+        "currency": "GBP"
+      },
+      "quantity": "3",
+      "tax_rate": "0.00",
+      "unit_price": {
+        "amount": "127.50",
+        "currency": "GBP"
+      }
+    },
+    {
+      "description": "Synthetic Service Item 02",
+      "discount": null,
+      "line_number": 2,
+      "line_total": {
+        "amount": "79.25",
+        "currency": "GBP"
+      },
+      "quantity": "1",
+      "tax_rate": "0.00",
+      "unit_price": {
+        "amount": "79.25",
+        "currency": "GBP"
+      }
+    },
+    {
+      "description": "Synthetic Service Item 03",
+      "discount": null,
+      "line_number": 3,
+      "line_total": {
+        "amount": "237.75",
+        "currency": "GBP"
+      },
+      "quantity": "3",
+      "tax_rate": "0.00",
+      "unit_price": {
+        "amount": "79.25",
+        "currency": "GBP"
+      }
+    }
+  ],
+  "po_number": "PO-75435",
+  "schema_version": "invoice_v1",
+  "shipping": null,
+  "subtotal": {
+    "amount": "699.50",
+    "currency": "GBP"
+  },
+  "tax_total": {
+    "amount": "0.00",
+    "currency": "GBP"
+  },
+  "vendor_name": "Northwind Logistics Ltd",
+  "vendor_tax_id": null
+}

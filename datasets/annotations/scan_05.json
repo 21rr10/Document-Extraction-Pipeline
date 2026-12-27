@@ -1,0 +1,58 @@
+{
+  "currency": "USD",
+  "customer_name": "Enterprise Demo Holdings",
+  "document_kind": "INVOICE",
+  "document_number": "INV-SCAN-005",
+  "due_date": "2026-04-03",
+  "grand_total": {
+    "amount": "291.00",
+    "currency": "USD"
+  },
+  "header_discount": null,
+  "issue_date": "2026-03-04",
+  "line_items": [
+    {
+      "description": "Synthetic Service Item 01",
+      "discount": null,
+      "line_number": 1,
+      "line_total": {
+        "amount": "195.00",
+        "currency": "USD"
+      },
+      "quantity": "2",
+      "tax_rate": "0.00",
+      "unit_price": {
+        "amount": "97.50",
+        "currency": "USD"
+      }
+    },
+    {
+      "description": "Synthetic Service Item 02",
+      "discount": null,
+      "line_number": 2,
+      "line_total": {
+        "amount": "96.00",
+        "currency": "USD"
+      },
+      "quantity": "2",
+      "tax_rate": "0.00",
+      "unit_price": {
+        "amount": "48.00",
+        "currency": "USD"
+      }
+    }
+  ],
+  "po_number": "PO-74781",
+  "schema_version": "invoice_v1",
+  "shipping": null,
+  "subtotal": {
+    "amount": "291.00",
+    "currency": "USD"
+  },
+  "tax_total": {
+    "amount": "0.00",
+    "currency": "USD"
+  },
+  "vendor_name": "Globex Industrial Supply",
+  "vendor_tax_id": null
+}

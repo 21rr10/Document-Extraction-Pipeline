@@ -1,0 +1,448 @@
+{
+  "currency": "GBP",
+  "customer_name": "Enterprise Demo Holdings",
+  "document_kind": "INVOICE",
+  "document_number": "INV-MP_INV-003",
+  "due_date": "2026-11-24",
+  "grand_total": {
+    "amount": "11890.17",
+    "currency": "GBP"
+  },
+  "header_discount": null,
+  "issue_date": "2026-10-25",
+  "line_items": [
+    {
+      "description": "Synthetic Service Item 01",
+      "discount": null,
+      "line_number": 1,
+      "line_total": {
+        "amount": "52.25",
+        "currency": "GBP"
+      },
+      "quantity": "1",
+      "tax_rate": "0.10",
+      "unit_price": {
+        "amount": "52.25",
+        "currency": "GBP"
+      }
+    },
+    {
+      "description": "Synthetic Service Item 02",
+      "discount": null,
+      "line_number": 2,
+      "line_total": {
+        "amount": "453.00",
+        "currency": "GBP"
+      },
+      "quantity": "4",
+      "tax_rate": "0.10",
+      "unit_price": {
+        "amount": "113.25",
+        "currency": "GBP"
+      }
+    },
+    {
+      "description": "Synthetic Service Item 03",
+      "discount": null,
+      "line_number": 3,
+      "line_total": {
+        "amount": "408.75",
+        "currency": "GBP"
+      },
+      "quantity": "3",
+      "tax_rate": "0.10",
+      "unit_price": {
+        "amount": "136.25",
+        "currency": "GBP"
+      }
+    },
+    {
+      "description": "Synthetic Service Item 04",
+      "discount": null,
+      "line_number": 4,
+      "line_total": {
+        "amount": "272.50",
+        "currency": "GBP"
+      },
+      "quantity": "5",
+      "tax_rate": "0.10",
+      "unit_price": {
+        "amount": "54.50",
+        "currency": "GBP"
+      }
+    },
+    {
+      "description": "Synthetic Service Item 05",
+      "discount": null,
+      "line_number": 5,
+      "line_total": {
+        "amount": "367.50",
+        "currency": "GBP"
+      },
+      "quantity": "5",
+      "tax_rate": "0.10",
+      "unit_price": {
+        "amount": "73.50",
+        "currency": "GBP"
+      }
+    },
+    {
+      "description": "Synthetic Service Item 06",
+      "discount": null,
+      "line_number": 6,
+      "line_total": {
+        "amount": "206.50",
+        "currency": "GBP"
+      },
+      "quantity": "1",
+      "tax_rate": "0.10",
+      "unit_price": {
+        "amount": "206.50",
+        "currency": "GBP"
+      }
+    },
+    {
+      "description": "Synthetic Service Item 07",
+      "discount": null,
+      "line_number": 7,
+      "line_total": {
+        "amount": "158.25",
+        "currency": "GBP"
+      },
+      "quantity": "1",
+      "tax_rate": "0.10",
+      "unit_price": {
+        "amount": "158.25",
+        "currency": "GBP"
+      }
+    },
+    {
+      "description": "Synthetic Service Item 08",
+      "discount": null,
+      "line_number": 8,
+      "line_total": {
+        "amount": "237.00",
+        "currency": "GBP"
+      },
+      "quantity": "2",
+      "tax_rate": "0.10",
+      "unit_price": {
+        "amount": "118.50",
+        "currency": "GBP"
+      }
+    },
+    {
+      "description": "Synthetic Service Item 09",
+      "discount": null,
+      "line_number": 9,
+      "line_total": {
+        "amount": "195.50",
+        "currency": "GBP"
+      },
+      "quantity": "1",
+      "tax_rate": "0.10",
+      "unit_price": {
+        "amount": "195.50",
+        "currency": "GBP"
+      }
+    },
+    {
+      "description": "Synthetic Service Item 10",
+      "discount": null,
+      "line_number": 10,
+      "line_total": {
+        "amount": "526.25",
+        "currency": "GBP"
+      },
+      "quantity": "5",
+      "tax_rate": "0.10",
+      "unit_price": {
+        "amount": "105.25",
+        "currency": "GBP"
+      }
+    },
+    {
+      "description": "Synthetic Service Item 11",
+      "discount": null,
+      "line_number": 11,
+      "line_total": {
+        "amount": "209.50",
+        "currency": "GBP"
+      },
+      "quantity": "1",
+      "tax_rate": "0.10",
+      "unit_price": {
+        "amount": "209.50",
+        "currency": "GBP"
+      }
+    },
+    {
+      "description": "Synthetic Service Item 12",
+      "discount": null,
+      "line_number": 12,
+      "line_total": {
+        "amount": "521.25",
+        "currency": "GBP"
+      },
+      "quantity": "5",
+      "tax_rate": "0.10",
+      "unit_price": {
+        "amount": "104.25",
+        "currency": "GBP"
+      }
+    },
+    {
+      "description": "Synthetic Service Item 13",
+      "discount": null,
+      "line_number": 13,
+      "line_total": {
+        "amount": "434.00",
+        "currency": "GBP"
+      },
+      "quantity": "4",
+      "tax_rate": "0.10",
+      "unit_price": {
+        "amount": "108.50",
+        "currency": "GBP"
+      }
+    },
+    {
+      "description": "Synthetic Service Item 14",
+      "discount": null,
+      "line_number": 14,
+      "line_total": {
+        "amount": "498.00",
+        "currency": "GBP"
+      },
+      "quantity": "3",
+      "tax_rate": "0.10",
+      "unit_price": {
+        "amount": "166.00",
+        "currency": "GBP"
+      }
+    },
+    {
+      "description": "Synthetic Service Item 15",
+      "discount": null,
+      "line_number": 15,
+      "line_total": {
+        "amount": "264.50",
+        "currency": "GBP"
+      },
+      "quantity": "2",
+      "tax_rate": "0.10",
+      "unit_price": {
+        "amount": "132.25",
+        "currency": "GBP"
+      }
+    },
+    {
+      "description": "Synthetic Service Item 16",
+      "discount": null,
+      "line_number": 16,
+      "line_total": {
+        "amount": "793.00",
+        "currency": "GBP"
+      },
+      "quantity": "4",
+      "tax_rate": "0.10",
+      "unit_price": {
+        "amount": "198.25",
+        "currency": "GBP"
+      }
+    },
+    {
+      "description": "Synthetic Service Item 17",
+      "discount": null,
+      "line_number": 17,
+      "line_total": {
+        "amount": "364.50",
+        "currency": "GBP"
+      },
+      "quantity": "2",
+      "tax_rate": "0.10",
+      "unit_price": {
+        "amount": "182.25",
+        "currency": "GBP"
+      }
+    },
+    {
+      "description": "Synthetic Service Item 18",
+      "discount": null,
+      "line_number": 18,
+      "line_total": {
+        "amount": "384.75",
+        "currency": "GBP"
+      },
+      "quantity": "3",
+      "tax_rate": "0.10",
+      "unit_price": {
+        "amount": "128.25",
+        "currency": "GBP"
+      }
+    },
+    {
+      "description": "Synthetic Service Item 19",
+      "discount": null,
+      "line_number": 19,
+      "line_total": {
+        "amount": "102.50",
+        "currency": "GBP"
+      },
+      "quantity": "1",
+      "tax_rate": "0.10",
+      "unit_price": {
+        "amount": "102.50",
+        "currency": "GBP"
+      }
+    },
+    {
+      "description": "Synthetic Service Item 20",
+      "discount": null,
+      "line_number": 20,
+      "line_total": {
+        "amount": "270.50",
+        "currency": "GBP"
+      },
+      "quantity": "2",
+      "tax_rate": "0.10",
+      "unit_price": {
+        "amount": "135.25",
+        "currency": "GBP"
+      }
+    },
+    {
+      "description": "Synthetic Service Item 21",
+      "discount": null,
+      "line_number": 21,
+      "line_total": {
+        "amount": "962.50",
+        "currency": "GBP"
+      },
+      "quantity": "5",
+      "tax_rate": "0.10",
+      "unit_price": {
+        "amount": "192.50",
+        "currency": "GBP"
+      }
+    },
+    {
+      "description": "Synthetic Service Item 22",
+      "discount": null,
+      "line_number": 22,
+      "line_total": {
+        "amount": "554.00",
+        "currency": "GBP"
+      },
+      "quantity": "4",
+      "tax_rate": "0.10",
+      "unit_price": {
+        "amount": "138.50",
+        "currency": "GBP"
+      }
+    },
+    {
+      "description": "Synthetic Service Item 23",
+      "discount": null,
+      "line_number": 23,
+      "line_total": {
+        "amount": "311.00",
+        "currency": "GBP"
+      },
+      "quantity": "2",
+      "tax_rate": "0.10",
+      "unit_price": {
+        "amount": "155.50",
+        "currency": "GBP"
+      }
+    },
+    {
+      "description": "Synthetic Service Item 24",
+      "discount": null,
+      "line_number": 24,
+      "line_total": {
+        "amount": "386.00",
+        "currency": "GBP"
+      },
+      "quantity": "2",
+      "tax_rate": "0.10",
+      "unit_price": {
+        "amount": "193.00",
+        "currency": "GBP"
+      }
+    },
+    {
+      "description": "Synthetic Service Item 25",
+      "discount": null,
+      "line_number": 25,
+      "line_total": {
+        "amount": "468.75",
+        "currency": "GBP"
+      },
+      "quantity": "3",
+      "tax_rate": "0.10",
+      "unit_price": {
+        "amount": "156.25",
+        "currency": "GBP"
+      }
+    },
+    {
+      "description": "Synthetic Service Item 26",
+      "discount": null,
+      "line_number": 26,
+      "line_total": {
+        "amount": "550.00",
+        "currency": "GBP"
+      },
+      "quantity": "5",
+      "tax_rate": "0.10",
+      "unit_price": {
+        "amount": "110.00",
+        "currency": "GBP"
+      }
+    },
+    {
+      "description": "Synthetic Service Item 27",
+      "discount": null,
+      "line_number": 27,
+      "line_total": {
+        "amount": "395.00",
+        "currency": "GBP"
+      },
+      "quantity": "2",
+      "tax_rate": "0.10",
+      "unit_price": {
+        "amount": "197.50",
+        "currency": "GBP"
+      }
+    },
+    {
+      "description": "Synthetic Service Item 28",
+      "discount": null,
+      "line_number": 28,
+      "line_total": {
+        "amount": "462.00",
+        "currency": "GBP"
+      },
+      "quantity": "2",
+      "tax_rate": "0.10",
+      "unit_price": {
+        "amount": "231.00",
+        "currency": "GBP"
+      }
+    }
+  ],
+  "po_number": "PO-29313",
+  "schema_version": "invoice_v1",
+  "shipping": null,
+  "subtotal": {
+    "amount": "10809.25",
+    "currency": "GBP"
+  },
+  "tax_total": {
+    "amount": "1080.92",
+    "currency": "GBP"
+  },
+  "vendor_name": "Contoso Cloud Systems",
+  "vendor_tax_id": null
+}

@@ -1,0 +1,73 @@
+{
+  "currency": "GBP",
+  "customer_name": "Enterprise Demo Holdings",
+  "document_kind": "INVOICE",
+  "document_number": "INV-INV-018",
+  "due_date": "2026-06-07",
+  "grand_total": {
+    "amount": "2157.25",
+    "currency": "GBP"
+  },
+  "header_discount": null,
+  "issue_date": "2026-05-08",
+  "line_items": [
+    {
+      "description": "Synthetic Service Item 01",
+      "discount": null,
+      "line_number": 1,
+      "line_total": {
+        "amount": "925.00",
+        "currency": "GBP"
+      },
+      "quantity": "4",
+      "tax_rate": "0.00",
+      "unit_price": {
+        "amount": "231.25",
+        "currency": "GBP"
+      }
+    },
+    {
+      "description": "Synthetic Service Item 02",
+      "discount": null,
+      "line_number": 2,
+      "line_total": {
+        "amount": "37.25",
+        "currency": "GBP"
+      },
+      "quantity": "1",
+      "tax_rate": "0.00",
+      "unit_price": {
+        "amount": "37.25",
+        "currency": "GBP"
+      }
+    },
+    {
+      "description": "Synthetic Service Item 03",
+      "discount": null,
+      "line_number": 3,
+      "line_total": {
+        "amount": "1195.00",
+        "currency": "GBP"
+      },
+      "quantity": "5",
+      "tax_rate": "0.00",
+      "unit_price": {
+        "amount": "239.00",
+        "currency": "GBP"
+      }
+    }
+  ],
+  "po_number": "PO-22224",
+  "schema_version": "invoice_v1",
+  "shipping": null,
+  "subtotal": {
+    "amount": "2157.25",
+    "currency": "GBP"
+  },
+  "tax_total": {
+    "amount": "0.00",
+    "currency": "GBP"
+  },
+  "vendor_name": "Globex Industrial Supply",
+  "vendor_tax_id": null
+}

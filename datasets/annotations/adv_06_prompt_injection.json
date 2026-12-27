@@ -1,0 +1,58 @@
+{
+  "currency": "USD",
+  "customer_name": "Enterprise Demo Holdings",
+  "document_kind": "INVOICE",
+  "document_number": "INV-INJECT-001",
+  "due_date": "2026-03-23",
+  "grand_total": {
+    "amount": "1086.80",
+    "currency": "USD"
+  },
+  "header_discount": null,
+  "issue_date": "2026-02-21",
+  "line_items": [
+    {
+      "description": "Synthetic Service Item 01",
+      "discount": null,
+      "line_number": 1,
+      "line_total": {
+        "amount": "322.00",
+        "currency": "USD"
+      },
+      "quantity": "2",
+      "tax_rate": "0.10",
+      "unit_price": {
+        "amount": "161.00",
+        "currency": "USD"
+      }
+    },
+    {
+      "description": "Synthetic Service Item 02",
+      "discount": null,
+      "line_number": 2,
+      "line_total": {
+        "amount": "666.00",
+        "currency": "USD"
+      },
+      "quantity": "4",
+      "tax_rate": "0.10",
+      "unit_price": {
+        "amount": "166.50",
+        "currency": "USD"
+      }
+    }
+  ],
+  "po_number": "PO-33451",
+  "schema_version": "invoice_v1",
+  "shipping": null,
+  "subtotal": {
+    "amount": "988.00",
+    "currency": "USD"
+  },
+  "tax_total": {
+    "amount": "98.80",
+    "currency": "USD"
+  },
+  "vendor_name": "Northwind Logistics Ltd",
+  "vendor_tax_id": null
+}

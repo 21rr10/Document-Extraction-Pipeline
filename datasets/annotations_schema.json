@@ -1,0 +1,174 @@
+{
+  "$defs": {
+    "DatasetEntry": {
+      "additionalProperties": false,
+      "description": "Single fixture record tracked inside ``manifest.json``.",
+      "properties": {
+        "annotation_path": {
+          "anyOf": [
+            {
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Annotation Path"
+        },
+        "annotation_sha256": {
+          "anyOf": [
+            {
+              "maxLength": 64,
+              "minLength": 64,
+              "pattern": "^[0-9a-f]{64}$",
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Annotation Sha256"
+        },
+        "category": {
+          "$ref": "#/$defs/FixtureCategory"
+        },
+        "doc_id": {
+          "minLength": 1,
+          "title": "Doc Id",
+          "type": "string"
+        },
+        "expected_keywords": {
+          "default": [],
+          "items": {
+            "type": "string"
+          },
+          "title": "Expected Keywords",
+          "type": "array"
+        },
+        "expected_quarantine_reason": {
+          "anyOf": [
+            {
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Expected Quarantine Reason"
+        },
+        "expected_route": {
+          "minLength": 1,
+          "title": "Expected Route",
+          "type": "string"
+        },
+        "file_path": {
+          "minLength": 1,
+          "title": "File Path",
+          "type": "string"
+        },
+        "file_sha256": {
+          "maxLength": 64,
+          "minLength": 64,
+          "pattern": "^[0-9a-f]{64}$",
+          "title": "File Sha256",
+          "type": "string"
+        },
+        "is_adversarial": {
+          "default": false,
+          "title": "Is Adversarial",
+          "type": "boolean"
+        },
+        "math_valid": {
+          "default": true,
+          "title": "Math Valid",
+          "type": "boolean"
+        },
+        "pii_free": {
+          "default": true,
+          "title": "Pii Free",
+          "type": "boolean"
+        },
+        "schema_name": {
+          "anyOf": [
+            {
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Schema Name"
+        },
+        "split": {
+          "$ref": "#/$defs/DatasetSplit"
+        }
+      },
+      "required": [
+        "doc_id",
+        "file_path",
+        "file_sha256",
+        "expected_route",
+        "split",
+        "category"
+      ],
+      "title": "DatasetEntry",
+      "type": "object"
+    },
+    "DatasetSplit": {
+      "description": "Stratified evaluation splits.",
+      "enum": [
+        "dev",
+        "val",
+        "holdout"
+      ],
+      "title": "DatasetSplit",
+      "type": "string"
+    },
+    "FixtureCategory": {
+      "description": "Synthetic fixture classification for stratified coverage.",
+      "enum": [
+        "digital_invoice",
+        "multipage_invoice",
+        "financial_statement",
+        "scanned_degraded",
+        "handwritten_overlay",
+        "edge_case_invoice",
+        "adversarial"
+      ],
+      "title": "FixtureCategory",
+      "type": "string"
+    }
+  },
+  "additionalProperties": false,
+  "description": "Versioned manifest describing a synthetic benchmark corpus.",
+  "properties": {
+    "entries": {
+      "items": {
+        "$ref": "#/$defs/DatasetEntry"
+      },
+      "minItems": 1,
+      "title": "Entries",
+      "type": "array"
+    },
+    "generator_seed": {
+      "title": "Generator Seed",
+      "type": "integer"
+    },
+    "manifest_version": {
+      "default": "1.0.0",
+      "pattern": "^\\d+\\.\\d+\\.\\d+$",
+      "title": "Manifest Version",
+      "type": "string"
+    }
+  },
+  "required": [
+    "generator_seed",
+    "entries"
+  ],
+  "title": "DatasetManifest",
+  "type": "object"
+}

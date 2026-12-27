@@ -1,0 +1,88 @@
+{
+  "currency": "INR",
+  "customer_name": "Enterprise Demo Holdings",
+  "document_kind": "INVOICE",
+  "document_number": "INV-INV-014",
+  "due_date": "2026-09-19",
+  "grand_total": {
+    "amount": "723.00",
+    "currency": "INR"
+  },
+  "header_discount": null,
+  "issue_date": "2026-08-20",
+  "line_items": [
+    {
+      "description": "Synthetic Service Item 01",
+      "discount": null,
+      "line_number": 1,
+      "line_total": {
+        "amount": "164.00",
+        "currency": "INR"
+      },
+      "quantity": "2",
+      "tax_rate": "0.00",
+      "unit_price": {
+        "amount": "82.00",
+        "currency": "INR"
+      }
+    },
+    {
+      "description": "Synthetic Service Item 02",
+      "discount": null,
+      "line_number": 2,
+      "line_total": {
+        "amount": "90.75",
+        "currency": "INR"
+      },
+      "quantity": "3",
+      "tax_rate": "0.00",
+      "unit_price": {
+        "amount": "30.25",
+        "currency": "INR"
+      }
+    },
+    {
+      "description": "Synthetic Service Item 03",
+      "discount": null,
+      "line_number": 3,
+      "line_total": {
+        "amount": "416.25",
+        "currency": "INR"
+      },
+      "quantity": "5",
+      "tax_rate": "0.00",
+      "unit_price": {
+        "amount": "83.25",
+        "currency": "INR"
+      }
+    },
+    {
+      "description": "Synthetic Service Item 04",
+      "discount": null,
+      "line_number": 4,
+      "line_total": {
+        "amount": "52.00",
+        "currency": "INR"
+      },
+      "quantity": "2",
+      "tax_rate": "0.00",
+      "unit_price": {
+        "amount": "26.00",
+        "currency": "INR"
+      }
+    }
+  ],
+  "po_number": "PO-92719",
+  "schema_version": "invoice_v1",
+  "shipping": null,
+  "subtotal": {
+    "amount": "723.00",
+    "currency": "INR"
+  },
+  "tax_total": {
+    "amount": "0.00",
+    "currency": "INR"
+  },
+  "vendor_name": "Initech Software Corp",
+  "vendor_tax_id": null
+}

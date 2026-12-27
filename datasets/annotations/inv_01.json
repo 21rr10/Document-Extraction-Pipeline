@@ -1,0 +1,58 @@
+{
+  "currency": "USD",
+  "customer_name": "Enterprise Demo Holdings",
+  "document_kind": "INVOICE",
+  "document_number": "INV-INV-001",
+  "due_date": "2026-06-20",
+  "grand_total": {
+    "amount": "334.69",
+    "currency": "USD"
+  },
+  "header_discount": null,
+  "issue_date": "2026-05-21",
+  "line_items": [
+    {
+      "description": "Synthetic Service Item 01",
+      "discount": null,
+      "line_number": 1,
+      "line_total": {
+        "amount": "120.50",
+        "currency": "USD"
+      },
+      "quantity": "2",
+      "tax_rate": "0.05",
+      "unit_price": {
+        "amount": "60.25",
+        "currency": "USD"
+      }
+    },
+    {
+      "description": "Synthetic Service Item 02",
+      "discount": null,
+      "line_number": 2,
+      "line_total": {
+        "amount": "198.25",
+        "currency": "USD"
+      },
+      "quantity": "1",
+      "tax_rate": "0.05",
+      "unit_price": {
+        "amount": "198.25",
+        "currency": "USD"
+      }
+    }
+  ],
+  "po_number": "PO-81482",
+  "schema_version": "invoice_v1",
+  "shipping": null,
+  "subtotal": {
+    "amount": "318.75",
+    "currency": "USD"
+  },
+  "tax_total": {
+    "amount": "15.94",
+    "currency": "USD"
+  },
+  "vendor_name": "Stark Components Inc",
+  "vendor_tax_id": null
+}

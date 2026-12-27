@@ -1,0 +1,88 @@
+{
+  "currency": "GBP",
+  "customer_name": "Enterprise Demo Holdings",
+  "document_kind": "INVOICE",
+  "document_number": "INV-INV-006",
+  "due_date": "2026-06-16",
+  "grand_total": {
+    "amount": "2841.75",
+    "currency": "GBP"
+  },
+  "header_discount": null,
+  "issue_date": "2026-05-17",
+  "line_items": [
+    {
+      "description": "Synthetic Service Item 01",
+      "discount": null,
+      "line_number": 1,
+      "line_total": {
+        "amount": "935.00",
+        "currency": "GBP"
+      },
+      "quantity": "5",
+      "tax_rate": "0.00",
+      "unit_price": {
+        "amount": "187.00",
+        "currency": "GBP"
+      }
+    },
+    {
+      "description": "Synthetic Service Item 02",
+      "discount": null,
+      "line_number": 2,
+      "line_total": {
+        "amount": "1055.00",
+        "currency": "GBP"
+      },
+      "quantity": "5",
+      "tax_rate": "0.00",
+      "unit_price": {
+        "amount": "211.00",
+        "currency": "GBP"
+      }
+    },
+    {
+      "description": "Synthetic Service Item 03",
+      "discount": null,
+      "line_number": 3,
+      "line_total": {
+        "amount": "287.00",
+        "currency": "GBP"
+      },
+      "quantity": "2",
+      "tax_rate": "0.00",
+      "unit_price": {
+        "amount": "143.50",
+        "currency": "GBP"
+      }
+    },
+    {
+      "description": "Synthetic Service Item 04",
+      "discount": null,
+      "line_number": 4,
+      "line_total": {
+        "amount": "564.75",
+        "currency": "GBP"
+      },
+      "quantity": "3",
+      "tax_rate": "0.00",
+      "unit_price": {
+        "amount": "188.25",
+        "currency": "GBP"
+      }
+    }
+  ],
+  "po_number": "PO-83000",
+  "schema_version": "invoice_v1",
+  "shipping": null,
+  "subtotal": {
+    "amount": "2841.75",
+    "currency": "GBP"
+  },
+  "tax_total": {
+    "amount": "0.00",
+    "currency": "GBP"
+  },
+  "vendor_name": "Contoso Cloud Systems",
+  "vendor_tax_id": null
+}

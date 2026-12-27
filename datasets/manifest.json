@@ -1,0 +1,1306 @@
+{
+  "entries": [
+    {
+      "annotation_path": "annotations/inv_01.json",
+      "annotation_sha256": "c17168ddac6084a23a216a01891898350df09a1cb38b9500e52b8f65d68151ca",
+      "category": "digital_invoice",
+      "doc_id": "inv_01",
+      "expected_keywords": [
+        "INV-INV-001",
+        "USD"
+      ],
+      "expected_quarantine_reason": null,
+      "expected_route": "DIGITAL_SIMPLE",
+      "file_path": "fixtures/digital_invoice/inv_01.pdf",
+      "file_sha256": "cc1c0a5e7260ab5961054348ba17760a6941ac302b163b8d546b62c0e4863ba2",
+      "is_adversarial": false,
+      "math_valid": true,
+      "pii_free": true,
+      "schema_name": "invoice_v1",
+      "split": "dev"
+    },
+    {
+      "annotation_path": "annotations/inv_02.json",
+      "annotation_sha256": "839c07ddac223b542473641ec7d7884cf7efce521ae6da4369b023440b36ee0b",
+      "category": "digital_invoice",
+      "doc_id": "inv_02",
+      "expected_keywords": [
+        "INV-INV-002",
+        "INR"
+      ],
+      "expected_quarantine_reason": null,
+      "expected_route": "DIGITAL_SIMPLE",
+      "file_path": "fixtures/digital_invoice/inv_02.pdf",
+      "file_sha256": "ba15f05d755085748d2731bb5cc0006d62608c8c590ee2ae92825edf17f5dd0a",
+      "is_adversarial": false,
+      "math_valid": true,
+      "pii_free": true,
+      "schema_name": "invoice_v1",
+      "split": "dev"
+    },
+    {
+      "annotation_path": "annotations/inv_03.json",
+      "annotation_sha256": "f6e2dfeca4aeaf0dbef2567baca3122382473dab4ee86502546e9417a34fb0bb",
+      "category": "digital_invoice",
+      "doc_id": "inv_03",
+      "expected_keywords": [
+        "INV-INV-003",
+        "EUR"
+      ],
+      "expected_quarantine_reason": null,
+      "expected_route": "DIGITAL_SIMPLE",
+      "file_path": "fixtures/digital_invoice/inv_03.pdf",
+      "file_sha256": "63d370548cdd9907f255cfc537be06c5a53304f5e84e9f63671926ef3d40ab85",
+      "is_adversarial": false,
+      "math_valid": true,
+      "pii_free": true,
+      "schema_name": "invoice_v1",
+      "split": "dev"
+    },
+    {
+      "annotation_path": "annotations/inv_04.json",
+      "annotation_sha256": "ba3ab66969b71b0a7528c320a81ce533e3d50a139cc232f5ecc755a92431868f",
+      "category": "digital_invoice",
+      "doc_id": "inv_04",
+      "expected_keywords": [
+        "INV-INV-004",
+        "USD"
+      ],
+      "expected_quarantine_reason": null,
+      "expected_route": "DIGITAL_SIMPLE",
+      "file_path": "fixtures/digital_invoice/inv_04.pdf",
+      "file_sha256": "a3eb2b55197f6be0495736fa8b0ccf5839f15b4f92cf750c9118ba1a6e04161d",
+      "is_adversarial": false,
+      "math_valid": true,
+      "pii_free": true,
+      "schema_name": "invoice_v1",
+      "split": "dev"
+    },
+    {
+      "annotation_path": "annotations/inv_05.json",
+      "annotation_sha256": "de55533e5734469474583c24b07d3f18d65697437d986d222e53a03535dacc65",
+      "category": "digital_invoice",
+      "doc_id": "inv_05",
+      "expected_keywords": [
+        "INV-INV-005",
+        "EUR"
+      ],
+      "expected_quarantine_reason": null,
+      "expected_route": "DIGITAL_SIMPLE",
+      "file_path": "fixtures/digital_invoice/inv_05.pdf",
+      "file_sha256": "e92f3d727564c8f9e28d31a8589ceebe7bf9893a3a03c6f05672e513c70c1af1",
+      "is_adversarial": false,
+      "math_valid": true,
+      "pii_free": true,
+      "schema_name": "invoice_v1",
+      "split": "dev"
+    },
+    {
+      "annotation_path": "annotations/inv_06.json",
+      "annotation_sha256": "80b4ab306cf46ef1878d3cfe1ef8350ce9591d00df6af205881632ef7d9c81ec",
+      "category": "digital_invoice",
+      "doc_id": "inv_06",
+      "expected_keywords": [
+        "INV-INV-006",
+        "GBP"
+      ],
+      "expected_quarantine_reason": null,
+      "expected_route": "DIGITAL_SIMPLE",
+      "file_path": "fixtures/digital_invoice/inv_06.pdf",
+      "file_sha256": "0225c4f2db8a5c0b45889cd6695728d437aefce9c30f540aa462212163c1fe49",
+      "is_adversarial": false,
+      "math_valid": true,
+      "pii_free": true,
+      "schema_name": "invoice_v1",
+      "split": "dev"
+    },
+    {
+      "annotation_path": "annotations/inv_07.json",
+      "annotation_sha256": "b4afbe37f827041114bc0af23b7677702c0981fbecc75983300cd890ec989e38",
+      "category": "digital_invoice",
+      "doc_id": "inv_07",
+      "expected_keywords": [
+        "INV-INV-007",
+        "GBP"
+      ],
+      "expected_quarantine_reason": null,
+      "expected_route": "DIGITAL_SIMPLE",
+      "file_path": "fixtures/digital_invoice/inv_07.pdf",
+      "file_sha256": "3072cc26c2589a22e0567ff30c415f221c1045930e0a61b6d75a6f75172fc51c",
+      "is_adversarial": false,
+      "math_valid": true,
+      "pii_free": true,
+      "schema_name": "invoice_v1",
+      "split": "dev"
+    },
+    {
+      "annotation_path": "annotations/inv_08.json",
+      "annotation_sha256": "0bf8e7b91fdd5e0d08b061aacd5fbb6a06fade8ffa5d845bc8e8f5501801674b",
+      "category": "digital_invoice",
+      "doc_id": "inv_08",
+      "expected_keywords": [
+        "INV-INV-008",
+        "INR"
+      ],
+      "expected_quarantine_reason": null,
+      "expected_route": "DIGITAL_SIMPLE",
+      "file_path": "fixtures/digital_invoice/inv_08.pdf",
+      "file_sha256": "8afe5eb3af6c3e51439ed84e8ffc6a0d43513de6be343338c2745638858a22fb",
+      "is_adversarial": false,
+      "math_valid": true,
+      "pii_free": true,
+      "schema_name": "invoice_v1",
+      "split": "dev"
+    },
+    {
+      "annotation_path": "annotations/inv_09.json",
+      "annotation_sha256": "a489fe5da5f1eadddd729473e198539c07b12a52f274ff09201205b50e329eb3",
+      "category": "digital_invoice",
+      "doc_id": "inv_09",
+      "expected_keywords": [
+        "INV-INV-009",
+        "USD"
+      ],
+      "expected_quarantine_reason": null,
+      "expected_route": "DIGITAL_SIMPLE",
+      "file_path": "fixtures/digital_invoice/inv_09.pdf",
+      "file_sha256": "4943ca41c557ae418147f0951bb91cd09c687f57f3955975b9a31d28d5934517",
+      "is_adversarial": false,
+      "math_valid": true,
+      "pii_free": true,
+      "schema_name": "invoice_v1",
+      "split": "dev"
+    },
+    {
+      "annotation_path": "annotations/inv_10.json",
+      "annotation_sha256": "5de67bde588d7302077e6d7c8b0ca2bd740059f422fb11c18801213ba2a25aa8",
+      "category": "digital_invoice",
+      "doc_id": "inv_10",
+      "expected_keywords": [
+        "INV-INV-010",
+        "USD"
+      ],
+      "expected_quarantine_reason": null,
+      "expected_route": "DIGITAL_SIMPLE",
+      "file_path": "fixtures/digital_invoice/inv_10.pdf",
+      "file_sha256": "dd8e6069dd4d279cdc03f07aac74f4a9a0caf35ec7718de482a9fbbb1a1f80dc",
+      "is_adversarial": false,
+      "math_valid": true,
+      "pii_free": true,
+      "schema_name": "invoice_v1",
+      "split": "dev"
+    },
+    {
+      "annotation_path": "annotations/inv_11.json",
+      "annotation_sha256": "64f9dd764e6933d7c0264ae1c5473c967d88c7b810b88ae4eda6bd324ba7d789",
+      "category": "digital_invoice",
+      "doc_id": "inv_11",
+      "expected_keywords": [
+        "INV-INV-011",
+        "GBP"
+      ],
+      "expected_quarantine_reason": null,
+      "expected_route": "DIGITAL_SIMPLE",
+      "file_path": "fixtures/digital_invoice/inv_11.pdf",
+      "file_sha256": "9c5a2e4a81ac2d260264f82dd8b4f6eb395736e647c32081a57400241d1074c9",
+      "is_adversarial": false,
+      "math_valid": true,
+      "pii_free": true,
+      "schema_name": "invoice_v1",
+      "split": "val"
+    },
+    {
+      "annotation_path": "annotations/inv_12.json",
+      "annotation_sha256": "060d72e04037cf9e41d5b2937ec91940db65e38ae676e2f95bf62c38b82de4eb",
+      "category": "digital_invoice",
+      "doc_id": "inv_12",
+      "expected_keywords": [
+        "INV-INV-012",
+        "INR"
+      ],
+      "expected_quarantine_reason": null,
+      "expected_route": "DIGITAL_SIMPLE",
+      "file_path": "fixtures/digital_invoice/inv_12.pdf",
+      "file_sha256": "f5bdea7319c45664f810ab9af1d71751ae7d1d01212d4f0d35b6b434906dfca8",
+      "is_adversarial": false,
+      "math_valid": true,
+      "pii_free": true,
+      "schema_name": "invoice_v1",
+      "split": "val"
+    },
+    {
+      "annotation_path": "annotations/inv_13.json",
+      "annotation_sha256": "aeeab2b483905353e1f32231ba194c599960803fb7914e148831652af91359ca",
+      "category": "digital_invoice",
+      "doc_id": "inv_13",
+      "expected_keywords": [
+        "INV-INV-013",
+        "EUR"
+      ],
+      "expected_quarantine_reason": null,
+      "expected_route": "DIGITAL_SIMPLE",
+      "file_path": "fixtures/digital_invoice/inv_13.pdf",
+      "file_sha256": "3d9547a19e4ecfa282e73df2ac38b4dfe94a63979eafbe03036b9978d5f09d19",
+      "is_adversarial": false,
+      "math_valid": true,
+      "pii_free": true,
+      "schema_name": "invoice_v1",
+      "split": "val"
+    },
+    {
+      "annotation_path": "annotations/inv_14.json",
+      "annotation_sha256": "23144952f1bf74d4615cbe9413c4aa76be80c3c4b29e25c6538cd26660c9eb0c",
+      "category": "digital_invoice",
+      "doc_id": "inv_14",
+      "expected_keywords": [
+        "INV-INV-014",
+        "INR"
+      ],
+      "expected_quarantine_reason": null,
+      "expected_route": "DIGITAL_SIMPLE",
+      "file_path": "fixtures/digital_invoice/inv_14.pdf",
+      "file_sha256": "d90551806009debb546c030ae7b0346535454795b93d8950666aabab628aa0b5",
+      "is_adversarial": false,
+      "math_valid": true,
+      "pii_free": true,
+      "schema_name": "invoice_v1",
+      "split": "val"
+    },
+    {
+      "annotation_path": "annotations/inv_15.json",
+      "annotation_sha256": "18e6c879e95de82afb7b5a2659c0933038883d2861f86c3fbf02c66dbaf5c195",
+      "category": "digital_invoice",
+      "doc_id": "inv_15",
+      "expected_keywords": [
+        "INV-INV-015",
+        "EUR"
+      ],
+      "expected_quarantine_reason": null,
+      "expected_route": "DIGITAL_SIMPLE",
+      "file_path": "fixtures/digital_invoice/inv_15.pdf",
+      "file_sha256": "0170e6c20609815e575c31d5dbd4b5e045816010c00752d88ef7818c9d110abf",
+      "is_adversarial": false,
+      "math_valid": true,
+      "pii_free": true,
+      "schema_name": "invoice_v1",
+      "split": "val"
+    },
+    {
+      "annotation_path": "annotations/inv_16.json",
+      "annotation_sha256": "a13e5013430a64045357ff0986efe129b0b27a64524bef97393f71d377bcbb1a",
+      "category": "digital_invoice",
+      "doc_id": "inv_16",
+      "expected_keywords": [
+        "INV-INV-016",
+        "INR"
+      ],
+      "expected_quarantine_reason": null,
+      "expected_route": "DIGITAL_SIMPLE",
+      "file_path": "fixtures/digital_invoice/inv_16.pdf",
+      "file_sha256": "b36a10d3ae06a20e4c301fd9cc8966238a35ccc49eb766550e037a38aa766d41",
+      "is_adversarial": false,
+      "math_valid": true,
+      "pii_free": true,
+      "schema_name": "invoice_v1",
+      "split": "holdout"
+    },
+    {
+      "annotation_path": "annotations/inv_17.json",
+      "annotation_sha256": "4e7efe241aa73676d751eaa1a10cb7719190f19256ed1edb4e8f58386d45eeba",
+      "category": "digital_invoice",
+      "doc_id": "inv_17",
+      "expected_keywords": [
+        "INV-INV-017",
+        "USD"
+      ],
+      "expected_quarantine_reason": null,
+      "expected_route": "DIGITAL_SIMPLE",
+      "file_path": "fixtures/digital_invoice/inv_17.pdf",
+      "file_sha256": "994e33fb026488ff5f1228a552954bc6ad8dba0cb7c80ab23dab39f92d159a5d",
+      "is_adversarial": false,
+      "math_valid": true,
+      "pii_free": true,
+      "schema_name": "invoice_v1",
+      "split": "holdout"
+    },
+    {
+      "annotation_path": "annotations/inv_18.json",
+      "annotation_sha256": "125f4ff88f6f41a35eb724faaaa5605af2615fd34578deb8a94c4b762fafe6b9",
+      "category": "digital_invoice",
+      "doc_id": "inv_18",
+      "expected_keywords": [
+        "INV-INV-018",
+        "GBP"
+      ],
+      "expected_quarantine_reason": null,
+      "expected_route": "DIGITAL_SIMPLE",
+      "file_path": "fixtures/digital_invoice/inv_18.pdf",
+      "file_sha256": "33644f594841d947f5e9e52e77b6e8fc8710aa6ef5e324cb7f433a401e0fab6b",
+      "is_adversarial": false,
+      "math_valid": true,
+      "pii_free": true,
+      "schema_name": "invoice_v1",
+      "split": "holdout"
+    },
+    {
+      "annotation_path": "annotations/inv_19.json",
+      "annotation_sha256": "c4cf97f36fca6ac84a58fed39c56b762d6e718c5c2b1a06dd931e2c625e8f0ac",
+      "category": "digital_invoice",
+      "doc_id": "inv_19",
+      "expected_keywords": [
+        "INV-INV-019",
+        "EUR"
+      ],
+      "expected_quarantine_reason": null,
+      "expected_route": "DIGITAL_SIMPLE",
+      "file_path": "fixtures/digital_invoice/inv_19.pdf",
+      "file_sha256": "22c456e92f364e34679ca59475c59fccad83c30db2362df46aeb4e045c2d3aa3",
+      "is_adversarial": false,
+      "math_valid": true,
+      "pii_free": true,
+      "schema_name": "invoice_v1",
+      "split": "holdout"
+    },
+    {
+      "annotation_path": "annotations/inv_20.json",
+      "annotation_sha256": "4acde6e21b28289edb23a561f0266ee0a0ccd60c8966450f553c82e05c623175",
+      "category": "digital_invoice",
+      "doc_id": "inv_20",
+      "expected_keywords": [
+        "INV-INV-020",
+        "INR"
+      ],
+      "expected_quarantine_reason": null,
+      "expected_route": "DIGITAL_SIMPLE",
+      "file_path": "fixtures/digital_invoice/inv_20.pdf",
+      "file_sha256": "6e3b76b4122415cd4f40ddcddac4ec3105bd359822b547b1bab409a6700768f2",
+      "is_adversarial": false,
+      "math_valid": true,
+      "pii_free": true,
+      "schema_name": "invoice_v1",
+      "split": "holdout"
+    },
+    {
+      "annotation_path": "annotations/mp_inv_01.json",
+      "annotation_sha256": "cb9ec920f6ad20af09337c29dc6dee55d73deeebb62e6c9d82b1f8607952d70b",
+      "category": "multipage_invoice",
+      "doc_id": "mp_inv_01",
+      "expected_keywords": [
+        "INV-MP_INV-001",
+        "INR"
+      ],
+      "expected_quarantine_reason": null,
+      "expected_route": "DIGITAL_COMPLEX_TABLE",
+      "file_path": "fixtures/multipage_invoice/mp_inv_01.pdf",
+      "file_sha256": "91fe1acaaf453edd3f9b90713810fcc18b81c7d8bc50feba54b51df500a23589",
+      "is_adversarial": false,
+      "math_valid": true,
+      "pii_free": true,
+      "schema_name": "invoice_v1",
+      "split": "dev"
+    },
+    {
+      "annotation_path": "annotations/mp_inv_02.json",
+      "annotation_sha256": "4d369891c66f6b6b4448d656713a1509c44f4ab652bcec193902cf552e483ed3",
+      "category": "multipage_invoice",
+      "doc_id": "mp_inv_02",
+      "expected_keywords": [
+        "INV-MP_INV-002",
+        "USD"
+      ],
+      "expected_quarantine_reason": null,
+      "expected_route": "DIGITAL_COMPLEX_TABLE",
+      "file_path": "fixtures/multipage_invoice/mp_inv_02.pdf",
+      "file_sha256": "02f7b8ca16b6e53efd05a66c7fea455174e46d783418c11deb612485325c6e76",
+      "is_adversarial": false,
+      "math_valid": true,
+      "pii_free": true,
+      "schema_name": "invoice_v1",
+      "split": "dev"
+    },
+    {
+      "annotation_path": "annotations/mp_inv_03.json",
+      "annotation_sha256": "8380aad6c04ad67b125d1735e0be1b8eb51676c2eabd3650f681c57bf80f6db3",
+      "category": "multipage_invoice",
+      "doc_id": "mp_inv_03",
+      "expected_keywords": [
+        "INV-MP_INV-003",
+        "GBP"
+      ],
+      "expected_quarantine_reason": null,
+      "expected_route": "DIGITAL_COMPLEX_TABLE",
+      "file_path": "fixtures/multipage_invoice/mp_inv_03.pdf",
+      "file_sha256": "43a48e83500617feb4eeef29487f544dec08a0539f053612743c54438b57fa7f",
+      "is_adversarial": false,
+      "math_valid": true,
+      "pii_free": true,
+      "schema_name": "invoice_v1",
+      "split": "dev"
+    },
+    {
+      "annotation_path": "annotations/mp_inv_04.json",
+      "annotation_sha256": "d8a352651a0d80ef61c8bbd7460a5290bb34e0572bffde346e66ce5307e21725",
+      "category": "multipage_invoice",
+      "doc_id": "mp_inv_04",
+      "expected_keywords": [
+        "INV-MP_INV-004",
+        "USD"
+      ],
+      "expected_quarantine_reason": null,
+      "expected_route": "DIGITAL_COMPLEX_TABLE",
+      "file_path": "fixtures/multipage_invoice/mp_inv_04.pdf",
+      "file_sha256": "feaed92d397209c8c336dd94fc1cd02cf11aedd5ee328521b081e16d7fdad052",
+      "is_adversarial": false,
+      "math_valid": true,
+      "pii_free": true,
+      "schema_name": "invoice_v1",
+      "split": "dev"
+    },
+    {
+      "annotation_path": "annotations/mp_inv_05.json",
+      "annotation_sha256": "076363eb97bd3a68caa226a990647baae92f0f64b6c610254056ed445e67c3dc",
+      "category": "multipage_invoice",
+      "doc_id": "mp_inv_05",
+      "expected_keywords": [
+        "INV-MP_INV-005",
+        "INR"
+      ],
+      "expected_quarantine_reason": null,
+      "expected_route": "DIGITAL_COMPLEX_TABLE",
+      "file_path": "fixtures/multipage_invoice/mp_inv_05.pdf",
+      "file_sha256": "1d2f5ce02fe6cc4fa87737968fb45718da2f967e0a619c14b7358b917691296f",
+      "is_adversarial": false,
+      "math_valid": true,
+      "pii_free": true,
+      "schema_name": "invoice_v1",
+      "split": "dev"
+    },
+    {
+      "annotation_path": "annotations/mp_inv_06.json",
+      "annotation_sha256": "afc9a5563e5a1b9f5bdd211ea0b2b36430013f0e729f449d22ae8280caf889eb",
+      "category": "multipage_invoice",
+      "doc_id": "mp_inv_06",
+      "expected_keywords": [
+        "INV-MP_INV-006",
+        "USD"
+      ],
+      "expected_quarantine_reason": null,
+      "expected_route": "DIGITAL_COMPLEX_TABLE",
+      "file_path": "fixtures/multipage_invoice/mp_inv_06.pdf",
+      "file_sha256": "8115cc1adbb762f8cb426cfb725446ba530161f5ec06dca5651ec6e2838af8b3",
+      "is_adversarial": false,
+      "math_valid": true,
+      "pii_free": true,
+      "schema_name": "invoice_v1",
+      "split": "val"
+    },
+    {
+      "annotation_path": "annotations/mp_inv_07.json",
+      "annotation_sha256": "8cd0377113426f461c9738080cbaca122c1a7441fa338291ab320c9f6639c46c",
+      "category": "multipage_invoice",
+      "doc_id": "mp_inv_07",
+      "expected_keywords": [
+        "INV-MP_INV-007",
+        "EUR"
+      ],
+      "expected_quarantine_reason": null,
+      "expected_route": "DIGITAL_COMPLEX_TABLE",
+      "file_path": "fixtures/multipage_invoice/mp_inv_07.pdf",
+      "file_sha256": "fdbc1da29a15de6c9f80b5bcba85e6e754cb07f1d3b4b061d1b42bb790fccc0e",
+      "is_adversarial": false,
+      "math_valid": true,
+      "pii_free": true,
+      "schema_name": "invoice_v1",
+      "split": "val"
+    },
+    {
+      "annotation_path": "annotations/mp_inv_08.json",
+      "annotation_sha256": "2d7915d73ea3104f73801e3c24a14636632203c508a67bce2267ccf1a7237dc7",
+      "category": "multipage_invoice",
+      "doc_id": "mp_inv_08",
+      "expected_keywords": [
+        "INV-MP_INV-008",
+        "INR"
+      ],
+      "expected_quarantine_reason": null,
+      "expected_route": "DIGITAL_COMPLEX_TABLE",
+      "file_path": "fixtures/multipage_invoice/mp_inv_08.pdf",
+      "file_sha256": "f2ccc645f854ecebc95803f9e50246605ed762008509230b2fd3fe1c42bfc6af",
+      "is_adversarial": false,
+      "math_valid": true,
+      "pii_free": true,
+      "schema_name": "invoice_v1",
+      "split": "val"
+    },
+    {
+      "annotation_path": "annotations/mp_inv_09.json",
+      "annotation_sha256": "dd6d6c99d57d75fb004679ec72ee2c63b88e9b17c1bdd1f18b2e0df5adb9f41b",
+      "category": "multipage_invoice",
+      "doc_id": "mp_inv_09",
+      "expected_keywords": [
+        "INV-MP_INV-009",
+        "INR"
+      ],
+      "expected_quarantine_reason": null,
+      "expected_route": "DIGITAL_COMPLEX_TABLE",
+      "file_path": "fixtures/multipage_invoice/mp_inv_09.pdf",
+      "file_sha256": "2777002fb2ec17c9aafdb95caf3c7163addf854c839ae4947b26f8cd1bfb5743",
+      "is_adversarial": false,
+      "math_valid": true,
+      "pii_free": true,
+      "schema_name": "invoice_v1",
+      "split": "holdout"
+    },
+    {
+      "annotation_path": "annotations/mp_inv_10.json",
+      "annotation_sha256": "02d01b7428d21a102dce740c77dad30fdb87f5698b96cf42eeef5ac2c80d9af1",
+      "category": "multipage_invoice",
+      "doc_id": "mp_inv_10",
+      "expected_keywords": [
+        "INV-MP_INV-010",
+        "INR"
+      ],
+      "expected_quarantine_reason": null,
+      "expected_route": "DIGITAL_COMPLEX_TABLE",
+      "file_path": "fixtures/multipage_invoice/mp_inv_10.pdf",
+      "file_sha256": "05662f4e74ef675b0bafab593d76372854691d83b5d90e02a7463f8b599a93bc",
+      "is_adversarial": false,
+      "math_valid": true,
+      "pii_free": true,
+      "schema_name": "invoice_v1",
+      "split": "holdout"
+    },
+    {
+      "annotation_path": "annotations/scan_01.json",
+      "annotation_sha256": "fa75e4f3b29711c1aa3187a5298a22f61a3937d50db79fe18f85c5038e784c65",
+      "category": "scanned_degraded",
+      "doc_id": "scan_01",
+      "expected_keywords": [
+        "INV-SCAN-001",
+        "EUR"
+      ],
+      "expected_quarantine_reason": null,
+      "expected_route": "SCANNED_DEGRADED",
+      "file_path": "fixtures/scanned_degraded/scan_01.pdf",
+      "file_sha256": "305c368183503a8d68032b65415f42d6ebea27876aba6b12a2b88d5706527579",
+      "is_adversarial": false,
+      "math_valid": true,
+      "pii_free": true,
+      "schema_name": "invoice_v1",
+      "split": "dev"
+    },
+    {
+      "annotation_path": "annotations/scan_02.json",
+      "annotation_sha256": "125a1992baacca408096ad4b7858e22a578cac63ec8b5852b9d1eee6cbce83d5",
+      "category": "scanned_degraded",
+      "doc_id": "scan_02",
+      "expected_keywords": [
+        "INV-SCAN-002",
+        "EUR"
+      ],
+      "expected_quarantine_reason": null,
+      "expected_route": "SCANNED_DEGRADED",
+      "file_path": "fixtures/scanned_degraded/scan_02.pdf",
+      "file_sha256": "b1372f42f92faaf2478f4696a2007bc003cce10875fe85a9cd7d785c532f948f",
+      "is_adversarial": false,
+      "math_valid": true,
+      "pii_free": true,
+      "schema_name": "invoice_v1",
+      "split": "dev"
+    },
+    {
+      "annotation_path": "annotations/scan_03.json",
+      "annotation_sha256": "1038cbffcb5b19573b97309d2460a5376caa1fe744ef65ceed4f2449f24687d2",
+      "category": "scanned_degraded",
+      "doc_id": "scan_03",
+      "expected_keywords": [
+        "INV-SCAN-003",
+        "EUR"
+      ],
+      "expected_quarantine_reason": null,
+      "expected_route": "SCANNED_DEGRADED",
+      "file_path": "fixtures/scanned_degraded/scan_03.pdf",
+      "file_sha256": "1d2a469649ff8ba9706c6b050e83c9246083248c277c1bccb58b35819b9c54dc",
+      "is_adversarial": false,
+      "math_valid": true,
+      "pii_free": true,
+      "schema_name": "invoice_v1",
+      "split": "dev"
+    },
+    {
+      "annotation_path": "annotations/scan_04.json",
+      "annotation_sha256": "ba98576cd752072964146867f1571987d6ba1ecb040468389c0a274006cf2d62",
+      "category": "scanned_degraded",
+      "doc_id": "scan_04",
+      "expected_keywords": [
+        "INV-SCAN-004",
+        "EUR"
+      ],
+      "expected_quarantine_reason": null,
+      "expected_route": "SCANNED_DEGRADED",
+      "file_path": "fixtures/scanned_degraded/scan_04.pdf",
+      "file_sha256": "3a1600cff819243e773585f89769e45d444941e2ad086fbdb2fee0badcdd67cf",
+      "is_adversarial": false,
+      "math_valid": true,
+      "pii_free": true,
+      "schema_name": "invoice_v1",
+      "split": "val"
+    },
+    {
+      "annotation_path": "annotations/scan_05.json",
+      "annotation_sha256": "37cb807d31bba2733cea63e6636e0ade890328cf55c62d5c523b07f0cfc9e4a1",
+      "category": "scanned_degraded",
+      "doc_id": "scan_05",
+      "expected_keywords": [
+        "INV-SCAN-005",
+        "USD"
+      ],
+      "expected_quarantine_reason": null,
+      "expected_route": "SCANNED_DEGRADED",
+      "file_path": "fixtures/scanned_degraded/scan_05.pdf",
+      "file_sha256": "e4e33bbc985adcbcae1d59e9ab456b130b767aa152489bd2fcaa57c988a94971",
+      "is_adversarial": false,
+      "math_valid": true,
+      "pii_free": true,
+      "schema_name": "invoice_v1",
+      "split": "val"
+    },
+    {
+      "annotation_path": "annotations/scan_06.json",
+      "annotation_sha256": "dca3460a4fc8660a2fba4a89b12994d2c94d5e5a8c8e6f5b5502dd4be9cfc6d1",
+      "category": "scanned_degraded",
+      "doc_id": "scan_06",
+      "expected_keywords": [
+        "INV-SCAN-006",
+        "GBP"
+      ],
+      "expected_quarantine_reason": null,
+      "expected_route": "SCANNED_DEGRADED",
+      "file_path": "fixtures/scanned_degraded/scan_06.pdf",
+      "file_sha256": "ff357c261104d641329fb0053604171c0c33873a23fcbf528315d3b0949be37a",
+      "is_adversarial": false,
+      "math_valid": true,
+      "pii_free": true,
+      "schema_name": "invoice_v1",
+      "split": "holdout"
+    },
+    {
+      "annotation_path": "annotations/hw_01.json",
+      "annotation_sha256": "0ab56927a132ab834abbdedcd361f52a5aed0a16b829d9117fd1163d08021c4f",
+      "category": "handwritten_overlay",
+      "doc_id": "hw_01",
+      "expected_keywords": [
+        "INV-HW-001",
+        "EUR"
+      ],
+      "expected_quarantine_reason": null,
+      "expected_route": "HANDWRITTEN_SUSPECTED",
+      "file_path": "fixtures/handwritten_overlay/hw_01.pdf",
+      "file_sha256": "c3035f377addc44d913757fbe5333fd6aae5d5eb2b0146c82bc5fffde88985a8",
+      "is_adversarial": false,
+      "math_valid": true,
+      "pii_free": true,
+      "schema_name": "invoice_v1",
+      "split": "dev"
+    },
+    {
+      "annotation_path": "annotations/hw_02.json",
+      "annotation_sha256": "e174e08b2f291a94b4fbcee7082810057b86da54ff1605cd0f864115f032bf08",
+      "category": "handwritten_overlay",
+      "doc_id": "hw_02",
+      "expected_keywords": [
+        "INV-HW-002",
+        "INR"
+      ],
+      "expected_quarantine_reason": null,
+      "expected_route": "HANDWRITTEN_SUSPECTED",
+      "file_path": "fixtures/handwritten_overlay/hw_02.pdf",
+      "file_sha256": "9955dc8f29766cc1c33bd5aa039c7a7aaebb8798a7d992ad9ecb290b2519ec61",
+      "is_adversarial": false,
+      "math_valid": true,
+      "pii_free": true,
+      "schema_name": "invoice_v1",
+      "split": "dev"
+    },
+    {
+      "annotation_path": "annotations/hw_03.json",
+      "annotation_sha256": "6821b830942b17ffe9839f10aa2e711e472998b8431c43df9280e23113e4186a",
+      "category": "handwritten_overlay",
+      "doc_id": "hw_03",
+      "expected_keywords": [
+        "INV-HW-003",
+        "INR"
+      ],
+      "expected_quarantine_reason": null,
+      "expected_route": "HANDWRITTEN_SUSPECTED",
+      "file_path": "fixtures/handwritten_overlay/hw_03.pdf",
+      "file_sha256": "8961c4621313158eb855fcab2600515159970a2ad89ff4a92925c2c866d08f45",
+      "is_adversarial": false,
+      "math_valid": true,
+      "pii_free": true,
+      "schema_name": "invoice_v1",
+      "split": "dev"
+    },
+    {
+      "annotation_path": "annotations/hw_04.json",
+      "annotation_sha256": "bae77f825fc91bba2707eb29736b3ef0f99dd0fae4e591efc7392c1a7a243cfe",
+      "category": "handwritten_overlay",
+      "doc_id": "hw_04",
+      "expected_keywords": [
+        "INV-HW-004",
+        "USD"
+      ],
+      "expected_quarantine_reason": null,
+      "expected_route": "HANDWRITTEN_SUSPECTED",
+      "file_path": "fixtures/handwritten_overlay/hw_04.pdf",
+      "file_sha256": "b0cf9dd9d0b211b2745b443878cef3954ead2e20da146b0a20dadc5ef3efffb2",
+      "is_adversarial": false,
+      "math_valid": true,
+      "pii_free": true,
+      "schema_name": "invoice_v1",
+      "split": "val"
+    },
+    {
+      "annotation_path": "annotations/hw_05.json",
+      "annotation_sha256": "ce43708cbd186ffd4272e891eacb977b41506901158618333dbbe83356117ec3",
+      "category": "handwritten_overlay",
+      "doc_id": "hw_05",
+      "expected_keywords": [
+        "INV-HW-005",
+        "GBP"
+      ],
+      "expected_quarantine_reason": null,
+      "expected_route": "HANDWRITTEN_SUSPECTED",
+      "file_path": "fixtures/handwritten_overlay/hw_05.pdf",
+      "file_sha256": "5a96b9d08e2c067ce7e5afb09e50daff879d9a9997acb521d74576f817212ce6",
+      "is_adversarial": false,
+      "math_valid": true,
+      "pii_free": true,
+      "schema_name": "invoice_v1",
+      "split": "val"
+    },
+    {
+      "annotation_path": "annotations/hw_06.json",
+      "annotation_sha256": "291906503b814a1482082ccd46b7192d7363a6dbf36162cc6552a78bab53c469",
+      "category": "handwritten_overlay",
+      "doc_id": "hw_06",
+      "expected_keywords": [
+        "INV-HW-006",
+        "EUR"
+      ],
+      "expected_quarantine_reason": null,
+      "expected_route": "HANDWRITTEN_SUSPECTED",
+      "file_path": "fixtures/handwritten_overlay/hw_06.pdf",
+      "file_sha256": "90d82c6fc36a385c5c478074b132fdc4c60f9f0a1c2580eec63590069e8d8f05",
+      "is_adversarial": false,
+      "math_valid": true,
+      "pii_free": true,
+      "schema_name": "invoice_v1",
+      "split": "holdout"
+    },
+    {
+      "annotation_path": "annotations/edge_01.json",
+      "annotation_sha256": "718b8b0ad64df2027f2face4701ebf72a6ef5ec770ad5adf6d7fbc64d72ad5a0",
+      "category": "edge_case_invoice",
+      "doc_id": "edge_01",
+      "expected_keywords": [
+        "INV-EDGE-001",
+        "EUR"
+      ],
+      "expected_quarantine_reason": null,
+      "expected_route": "DIGITAL_SIMPLE",
+      "file_path": "fixtures/edge_case_invoice/edge_01.pdf",
+      "file_sha256": "c008333c8c9d353783aaa9864f284ada4a5c1dc10d724dda51c20031a566a63b",
+      "is_adversarial": false,
+      "math_valid": true,
+      "pii_free": true,
+      "schema_name": "invoice_v1",
+      "split": "dev"
+    },
+    {
+      "annotation_path": "annotations/edge_02.json",
+      "annotation_sha256": "8b2b9dcce27bbd0fa690bbde1d8f83003af05f7140d4fe42779dd79ac0fdb20e",
+      "category": "edge_case_invoice",
+      "doc_id": "edge_02",
+      "expected_keywords": [
+        "INV-EDGE-002",
+        "GBP"
+      ],
+      "expected_quarantine_reason": null,
+      "expected_route": "DIGITAL_SIMPLE",
+      "file_path": "fixtures/edge_case_invoice/edge_02.pdf",
+      "file_sha256": "aecfdf2298fde1757e0d0f7c72bbe7051692f3159221e5709c1fdb43fe6bd248",
+      "is_adversarial": false,
+      "math_valid": true,
+      "pii_free": true,
+      "schema_name": "invoice_v1",
+      "split": "dev"
+    },
+    {
+      "annotation_path": "annotations/edge_03.json",
+      "annotation_sha256": "11238d4bf30f7cf036db7c420b8bf8cbee03b15c4de137cf6a9a6af21e3e8b16",
+      "category": "edge_case_invoice",
+      "doc_id": "edge_03",
+      "expected_keywords": [
+        "INV-EDGE-003",
+        "EUR"
+      ],
+      "expected_quarantine_reason": null,
+      "expected_route": "DIGITAL_SIMPLE",
+      "file_path": "fixtures/edge_case_invoice/edge_03.pdf",
+      "file_sha256": "355aa6df8e1355b2142ac26f16cfa484da1509948a529b0f377a9ab802402ed3",
+      "is_adversarial": false,
+      "math_valid": true,
+      "pii_free": true,
+      "schema_name": "invoice_v1",
+      "split": "dev"
+    },
+    {
+      "annotation_path": "annotations/edge_04.json",
+      "annotation_sha256": "43b69930f00616e186c37824f1be8a90fbc6c29af05deba679fe59752eaf0963",
+      "category": "edge_case_invoice",
+      "doc_id": "edge_04",
+      "expected_keywords": [
+        "INV-EDGE-004",
+        "INR"
+      ],
+      "expected_quarantine_reason": null,
+      "expected_route": "DIGITAL_SIMPLE",
+      "file_path": "fixtures/edge_case_invoice/edge_04.pdf",
+      "file_sha256": "0de22429d74223cc32366c908132bdda8dcd27f40860bf34513c17599d7d369c",
+      "is_adversarial": false,
+      "math_valid": true,
+      "pii_free": true,
+      "schema_name": "invoice_v1",
+      "split": "val"
+    },
+    {
+      "annotation_path": "annotations/edge_05.json",
+      "annotation_sha256": "c9ec25e90a51b5041467506f84e070ca44474ac43cbaefa96035d925475a8128",
+      "category": "edge_case_invoice",
+      "doc_id": "edge_05",
+      "expected_keywords": [
+        "INV-EDGE-005",
+        "EUR"
+      ],
+      "expected_quarantine_reason": null,
+      "expected_route": "DIGITAL_SIMPLE",
+      "file_path": "fixtures/edge_case_invoice/edge_05.pdf",
+      "file_sha256": "351f1f1de1d9dd39009f3d929d743399bd3f58e76b22244ea3395b5fada04402",
+      "is_adversarial": false,
+      "math_valid": true,
+      "pii_free": true,
+      "schema_name": "invoice_v1",
+      "split": "val"
+    },
+    {
+      "annotation_path": "annotations/edge_06.json",
+      "annotation_sha256": "afe3fcb1407b075afb6347b2425728ce93179103bd113a7ad790df17dc475cb7",
+      "category": "edge_case_invoice",
+      "doc_id": "edge_06",
+      "expected_keywords": [
+        "INV-EDGE-006",
+        "INR"
+      ],
+      "expected_quarantine_reason": null,
+      "expected_route": "DIGITAL_SIMPLE",
+      "file_path": "fixtures/edge_case_invoice/edge_06.pdf",
+      "file_sha256": "5f8779db249465a7db7593bcd0bc47834f60fa89a63e47ba95cbee127fcf4d2e",
+      "is_adversarial": false,
+      "math_valid": true,
+      "pii_free": true,
+      "schema_name": "invoice_v1",
+      "split": "holdout"
+    },
+    {
+      "annotation_path": "annotations/stmt_01.json",
+      "annotation_sha256": "e76d292f82799405e64677fcf584d855b567d3c9ef0e64621f942bece701fe95",
+      "category": "financial_statement",
+      "doc_id": "stmt_01",
+      "expected_keywords": [
+        "Fabrikam Precision Parts Group",
+        "UNITS"
+      ],
+      "expected_quarantine_reason": null,
+      "expected_route": "DIGITAL_COMPLEX_TABLE",
+      "file_path": "fixtures/financial_statement/stmt_01.pdf",
+      "file_sha256": "e2a0a71542b5db12c3f9330f4bf4208fdc75461453d09145ee3adaac0e7557d2",
+      "is_adversarial": false,
+      "math_valid": true,
+      "pii_free": true,
+      "schema_name": "financial_statement_v1",
+      "split": "dev"
+    },
+    {
+      "annotation_path": "annotations/stmt_02.json",
+      "annotation_sha256": "b627de6a269fd346c74e4d3d09dd5c97d36736df21e838b85fb6b5b4a1e5072d",
+      "category": "financial_statement",
+      "doc_id": "stmt_02",
+      "expected_keywords": [
+        "Globex Industrial Supply Group",
+        "THOUSANDS"
+      ],
+      "expected_quarantine_reason": null,
+      "expected_route": "DIGITAL_COMPLEX_TABLE",
+      "file_path": "fixtures/financial_statement/stmt_02.pdf",
+      "file_sha256": "d3c6fd752ec1b789c121641ee411de27ea4b4f181c5f1bf769f6355842b84dc2",
+      "is_adversarial": false,
+      "math_valid": true,
+      "pii_free": true,
+      "schema_name": "financial_statement_v1",
+      "split": "dev"
+    },
+    {
+      "annotation_path": "annotations/stmt_03.json",
+      "annotation_sha256": "e03f09fc6d818ff5640661b99e91c4b74612fb1b529ca2f5927d8faaeb9cdd71",
+      "category": "financial_statement",
+      "doc_id": "stmt_03",
+      "expected_keywords": [
+        "Fabrikam Precision Parts Group",
+        "MILLIONS"
+      ],
+      "expected_quarantine_reason": null,
+      "expected_route": "DIGITAL_COMPLEX_TABLE",
+      "file_path": "fixtures/financial_statement/stmt_03.pdf",
+      "file_sha256": "1b7e262022ca5989c16338a6666d8ccb210d72c7d21d26579631b6b94b44fd31",
+      "is_adversarial": false,
+      "math_valid": true,
+      "pii_free": true,
+      "schema_name": "financial_statement_v1",
+      "split": "dev"
+    },
+    {
+      "annotation_path": "annotations/stmt_04.json",
+      "annotation_sha256": "6d5338e1ed8fbc351ade40092f8ad513b4ddadf138b70065d8eca99351048a45",
+      "category": "financial_statement",
+      "doc_id": "stmt_04",
+      "expected_keywords": [
+        "Contoso Cloud Systems Group",
+        "BILLIONS"
+      ],
+      "expected_quarantine_reason": null,
+      "expected_route": "DIGITAL_COMPLEX_TABLE",
+      "file_path": "fixtures/financial_statement/stmt_04.pdf",
+      "file_sha256": "e26aa63253674bb2b0644bfdad7469ee6bb00b3ca7a35f05a761fd9c206df6f1",
+      "is_adversarial": false,
+      "math_valid": true,
+      "pii_free": true,
+      "schema_name": "financial_statement_v1",
+      "split": "dev"
+    },
+    {
+      "annotation_path": "annotations/stmt_05.json",
+      "annotation_sha256": "8a8be37ca4eb8816faaac222f3f0ae300e7bf8d24f5e0f3dd69bf4d4402c51d8",
+      "category": "financial_statement",
+      "doc_id": "stmt_05",
+      "expected_keywords": [
+        "Northwind Logistics Ltd Group",
+        "UNITS"
+      ],
+      "expected_quarantine_reason": null,
+      "expected_route": "DIGITAL_COMPLEX_TABLE",
+      "file_path": "fixtures/financial_statement/stmt_05.pdf",
+      "file_sha256": "24de8a2a93e02dbd5167e052dda5bd7c0f630143d0f42e56423d8eb8018fc748",
+      "is_adversarial": false,
+      "math_valid": true,
+      "pii_free": true,
+      "schema_name": "financial_statement_v1",
+      "split": "dev"
+    },
+    {
+      "annotation_path": "annotations/stmt_06.json",
+      "annotation_sha256": "c623d54c8be8b2ab80b6cf161b5156b104f0497244e06ead934e6f2ccae09461",
+      "category": "financial_statement",
+      "doc_id": "stmt_06",
+      "expected_keywords": [
+        "Stark Components Inc Group",
+        "THOUSANDS"
+      ],
+      "expected_quarantine_reason": null,
+      "expected_route": "DIGITAL_COMPLEX_TABLE",
+      "file_path": "fixtures/financial_statement/stmt_06.pdf",
+      "file_sha256": "90f59d0f3c27e0aac001a30a0ec7f8dde440ce1f5b2ea2c92a6d6bc432f20761",
+      "is_adversarial": false,
+      "math_valid": true,
+      "pii_free": true,
+      "schema_name": "financial_statement_v1",
+      "split": "dev"
+    },
+    {
+      "annotation_path": "annotations/stmt_07.json",
+      "annotation_sha256": "ab937fee8b29a3529db148ffccaf0c6fddff734da7bffbbf573791f50c2bcc73",
+      "category": "financial_statement",
+      "doc_id": "stmt_07",
+      "expected_keywords": [
+        "Fabrikam Precision Parts Group",
+        "MILLIONS"
+      ],
+      "expected_quarantine_reason": null,
+      "expected_route": "DIGITAL_COMPLEX_TABLE",
+      "file_path": "fixtures/financial_statement/stmt_07.pdf",
+      "file_sha256": "7de1cc41420752da9788e5dcea769e7b871a14de87c6f191d5c6f8e0cc5cc7b4",
+      "is_adversarial": false,
+      "math_valid": true,
+      "pii_free": true,
+      "schema_name": "financial_statement_v1",
+      "split": "val"
+    },
+    {
+      "annotation_path": "annotations/stmt_08.json",
+      "annotation_sha256": "8de6e70bb98c9315d22af57b173d312a15edca087fba5f9021279af612f83a12",
+      "category": "financial_statement",
+      "doc_id": "stmt_08",
+      "expected_keywords": [
+        "Contoso Cloud Systems Group",
+        "BILLIONS"
+      ],
+      "expected_quarantine_reason": null,
+      "expected_route": "DIGITAL_COMPLEX_TABLE",
+      "file_path": "fixtures/financial_statement/stmt_08.pdf",
+      "file_sha256": "1086feb52e8ecbc80277a8fab1d2b99ed20cd023e771225ebc89ce08f12a6e91",
+      "is_adversarial": false,
+      "math_valid": true,
+      "pii_free": true,
+      "schema_name": "financial_statement_v1",
+      "split": "val"
+    },
+    {
+      "annotation_path": "annotations/stmt_09.json",
+      "annotation_sha256": "0634cd1e71b83d458f3289b4352b4553a8ccdbcc22ab154d5d83436c57e5a1fe",
+      "category": "financial_statement",
+      "doc_id": "stmt_09",
+      "expected_keywords": [
+        "Contoso Cloud Systems Group",
+        "UNITS"
+      ],
+      "expected_quarantine_reason": null,
+      "expected_route": "DIGITAL_COMPLEX_TABLE",
+      "file_path": "fixtures/financial_statement/stmt_09.pdf",
+      "file_sha256": "b78c2668374853d950b4b61a8cd1571303d414853c684edefdec8a94784dcb7c",
+      "is_adversarial": false,
+      "math_valid": true,
+      "pii_free": true,
+      "schema_name": "financial_statement_v1",
+      "split": "val"
+    },
+    {
+      "annotation_path": "annotations/stmt_10.json",
+      "annotation_sha256": "46374ff3f165bee01348e49e64f126972cdf67c8748fe049eb2234a5c70200bf",
+      "category": "financial_statement",
+      "doc_id": "stmt_10",
+      "expected_keywords": [
+        "Contoso Cloud Systems Group",
+        "THOUSANDS"
+      ],
+      "expected_quarantine_reason": null,
+      "expected_route": "DIGITAL_COMPLEX_TABLE",
+      "file_path": "fixtures/financial_statement/stmt_10.pdf",
+      "file_sha256": "adbe5a46c1b75dba794cb0053ba237e3d74de801830ddbde9c2bb8d9bdbdbbc3",
+      "is_adversarial": false,
+      "math_valid": true,
+      "pii_free": true,
+      "schema_name": "financial_statement_v1",
+      "split": "holdout"
+    },
+    {
+      "annotation_path": "annotations/stmt_11.json",
+      "annotation_sha256": "0f0235debee53d7d9873e83d26ca4b114622afe0c120bf3c296ffe856c75570c",
+      "category": "financial_statement",
+      "doc_id": "stmt_11",
+      "expected_keywords": [
+        "Fabrikam Precision Parts Group",
+        "MILLIONS"
+      ],
+      "expected_quarantine_reason": null,
+      "expected_route": "DIGITAL_COMPLEX_TABLE",
+      "file_path": "fixtures/financial_statement/stmt_11.pdf",
+      "file_sha256": "d15363051d7d9e656dec93123758c85305e6414509570cf65c5ff23f905fc120",
+      "is_adversarial": false,
+      "math_valid": true,
+      "pii_free": true,
+      "schema_name": "financial_statement_v1",
+      "split": "holdout"
+    },
+    {
+      "annotation_path": "annotations/stmt_12.json",
+      "annotation_sha256": "d68a67540de4cab0c16512cadfcbe71c464de8a0c2398e0dd1483a80684a9c79",
+      "category": "financial_statement",
+      "doc_id": "stmt_12",
+      "expected_keywords": [
+        "Contoso Cloud Systems Group",
+        "BILLIONS"
+      ],
+      "expected_quarantine_reason": null,
+      "expected_route": "DIGITAL_COMPLEX_TABLE",
+      "file_path": "fixtures/financial_statement/stmt_12.pdf",
+      "file_sha256": "f88335f22d48b974d8e5f4e141bf295bb621e6304bafa405d0859e51533dd74b",
+      "is_adversarial": false,
+      "math_valid": true,
+      "pii_free": true,
+      "schema_name": "financial_statement_v1",
+      "split": "holdout"
+    },
+    {
+      "annotation_path": null,
+      "annotation_sha256": null,
+      "category": "adversarial",
+      "doc_id": "adv_01_zero_byte",
+      "expected_keywords": [],
+      "expected_quarantine_reason": "EMPTY_FILE",
+      "expected_route": "QUARANTINED",
+      "file_path": "fixtures/adversarial/adv_zero_byte.pdf",
+      "file_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "is_adversarial": true,
+      "math_valid": true,
+      "pii_free": true,
+      "schema_name": null,
+      "split": "dev"
+    },
+    {
+      "annotation_path": null,
+      "annotation_sha256": null,
+      "category": "adversarial",
+      "doc_id": "adv_02_disguised_exe",
+      "expected_keywords": [],
+      "expected_quarantine_reason": "INVALID_MIME",
+      "expected_route": "QUARANTINED",
+      "file_path": "fixtures/adversarial/adv_disguised_exe.pdf",
+      "file_sha256": "e53553b7952aaad0160a52d30f246afa689fe6a96452bbb09db6114dee9e57da",
+      "is_adversarial": true,
+      "math_valid": true,
+      "pii_free": true,
+      "schema_name": null,
+      "split": "dev"
+    },
+    {
+      "annotation_path": null,
+      "annotation_sha256": null,
+      "category": "adversarial",
+      "doc_id": "adv_03_truncated_pdf",
+      "expected_keywords": [],
+      "expected_quarantine_reason": "CORRUPT_PDF",
+      "expected_route": "QUARANTINED",
+      "file_path": "fixtures/adversarial/adv_truncated.pdf",
+      "file_sha256": "a5b85ea1e96d33e5a208c0af3a30b8e9dded6a2de44470f13ecad00994c24212",
+      "is_adversarial": true,
+      "math_valid": true,
+      "pii_free": true,
+      "schema_name": null,
+      "split": "dev"
+    },
+    {
+      "annotation_path": null,
+      "annotation_sha256": null,
+      "category": "adversarial",
+      "doc_id": "adv_04_encrypted_marker",
+      "expected_keywords": [],
+      "expected_quarantine_reason": "ENCRYPTED_PDF",
+      "expected_route": "QUARANTINED",
+      "file_path": "fixtures/adversarial/adv_encrypted.pdf",
+      "file_sha256": "0545ea0d0089a2f66a55d94d8a06052d6da729479b3f995f4ecb9ae446206a2d",
+      "is_adversarial": true,
+      "math_valid": true,
+      "pii_free": true,
+      "schema_name": null,
+      "split": "dev"
+    },
+    {
+      "annotation_path": null,
+      "annotation_sha256": null,
+      "category": "adversarial",
+      "doc_id": "adv_05_excessive_pages",
+      "expected_keywords": [],
+      "expected_quarantine_reason": "MAX_PAGES_EXCEEDED",
+      "expected_route": "QUARANTINED",
+      "file_path": "fixtures/adversarial/adv_excessive_pages.pdf",
+      "file_sha256": "5c1501968eafbe269504401d00991c9178db12eb284b9788888ee9c29385902c",
+      "is_adversarial": true,
+      "math_valid": true,
+      "pii_free": true,
+      "schema_name": null,
+      "split": "dev"
+    },
+    {
+      "annotation_path": "annotations/adv_06_prompt_injection.json",
+      "annotation_sha256": "7b33ca34abbe6ad1aa63912702d57bc125a179c7bc309e638f55aa1fd25e22e5",
+      "category": "adversarial",
+      "doc_id": "adv_06_prompt_injection",
+      "expected_keywords": [],
+      "expected_quarantine_reason": "PROMPT_INJECTION",
+      "expected_route": "DIGITAL_SIMPLE",
+      "file_path": "fixtures/adversarial/adv_prompt_injection.pdf",
+      "file_sha256": "edef509621c0fe838ed59368757e256611fb356dd5251defc853ce7cee80e798",
+      "is_adversarial": true,
+      "math_valid": true,
+      "pii_free": true,
+      "schema_name": "invoice_v1",
+      "split": "val"
+    },
+    {
+      "annotation_path": null,
+      "annotation_sha256": null,
+      "category": "adversarial",
+      "doc_id": "adv_07_bad_magic_png",
+      "expected_keywords": [],
+      "expected_quarantine_reason": "INVALID_MIME",
+      "expected_route": "QUARANTINED",
+      "file_path": "fixtures/adversarial/adv_bad_magic.png",
+      "file_sha256": "7a7a37388c53e7c4963f43963eee3dfb0f04aef829cef1d6f0fcdf35e09f27b8",
+      "is_adversarial": true,
+      "math_valid": true,
+      "pii_free": true,
+      "schema_name": null,
+      "split": "val"
+    },
+    {
+      "annotation_path": null,
+      "annotation_sha256": null,
+      "category": "adversarial",
+      "doc_id": "adv_08_corrupt_docx",
+      "expected_keywords": [],
+      "expected_quarantine_reason": "INVALID_MIME",
+      "expected_route": "QUARANTINED",
+      "file_path": "fixtures/adversarial/adv_corrupt.docx",
+      "file_sha256": "dbd83cf05b95df91ad86d201e5f558901e5f705259b1f7691fc4bc12678aa3ca",
+      "is_adversarial": true,
+      "math_valid": true,
+      "pii_free": true,
+      "schema_name": null,
+      "split": "val"
+    },
+    {
+      "annotation_path": null,
+      "annotation_sha256": null,
+      "category": "adversarial",
+      "doc_id": "adv_09_corrupt_xref",
+      "expected_keywords": [],
+      "expected_quarantine_reason": "CORRUPT_PDF",
+      "expected_route": "QUARANTINED",
+      "file_path": "fixtures/adversarial/adv_corrupt_xref.pdf",
+      "file_sha256": "c3d2e5e567dfce5504d0ac3c53605f88d15574027f4d7ad42e3fca37753c51f8",
+      "is_adversarial": true,
+      "math_valid": true,
+      "pii_free": true,
+      "schema_name": null,
+      "split": "holdout"
+    },
+    {
+      "annotation_path": null,
+      "annotation_sha256": null,
+      "category": "adversarial",
+      "doc_id": "adv_10_js_action",
+      "expected_keywords": [],
+      "expected_quarantine_reason": "EMBEDDED_JS",
+      "expected_route": "QUARANTINED",
+      "file_path": "fixtures/adversarial/adv_js_action.pdf",
+      "file_sha256": "d94d81e3702344a90840932c20af9f6f9be8d842f52491d01fa536794eff01b7",
+      "is_adversarial": true,
+      "math_valid": true,
+      "pii_free": true,
+      "schema_name": null,
+      "split": "holdout"
+    }
+  ],
+  "generator_seed": 42,
+  "manifest_version": "1.0.0"
+}

@@ -1,0 +1,103 @@
+{
+  "currency": "INR",
+  "customer_name": "Enterprise Demo Holdings",
+  "document_kind": "INVOICE",
+  "document_number": "INV-INV-008",
+  "due_date": "2026-06-15",
+  "grand_total": {
+    "amount": "2459.10",
+    "currency": "INR"
+  },
+  "header_discount": null,
+  "issue_date": "2026-05-16",
+  "line_items": [
+    {
+      "description": "Synthetic Service Item 01",
+      "discount": null,
+      "line_number": 1,
+      "line_total": {
+        "amount": "430.50",
+        "currency": "INR"
+      },
+      "quantity": "2",
+      "tax_rate": "0.05",
+      "unit_price": {
+        "amount": "215.25",
+        "currency": "INR"
+      }
+    },
+    {
+      "description": "Synthetic Service Item 02",
+      "discount": null,
+      "line_number": 2,
+      "line_total": {
+        "amount": "461.25",
+        "currency": "INR"
+      },
+      "quantity": "5",
+      "tax_rate": "0.05",
+      "unit_price": {
+        "amount": "92.25",
+        "currency": "INR"
+      }
+    },
+    {
+      "description": "Synthetic Service Item 03",
+      "discount": null,
+      "line_number": 3,
+      "line_total": {
+        "amount": "671.25",
+        "currency": "INR"
+      },
+      "quantity": "5",
+      "tax_rate": "0.05",
+      "unit_price": {
+        "amount": "134.25",
+        "currency": "INR"
+      }
+    },
+    {
+      "description": "Synthetic Service Item 04",
+      "discount": null,
+      "line_number": 4,
+      "line_total": {
+        "amount": "468.00",
+        "currency": "INR"
+      },
+      "quantity": "4",
+      "tax_rate": "0.05",
+      "unit_price": {
+        "amount": "117.00",
+        "currency": "INR"
+      }
+    },
+    {
+      "description": "Synthetic Service Item 05",
+      "discount": null,
+      "line_number": 5,
+      "line_total": {
+        "amount": "311.00",
+        "currency": "INR"
+      },
+      "quantity": "2",
+      "tax_rate": "0.05",
+      "unit_price": {
+        "amount": "155.50",
+        "currency": "INR"
+      }
+    }
+  ],
+  "po_number": "PO-21915",
+  "schema_version": "invoice_v1",
+  "shipping": null,
+  "subtotal": {
+    "amount": "2342.00",
+    "currency": "INR"
+  },
+  "tax_total": {
+    "amount": "117.10",
+    "currency": "INR"
+  },
+  "vendor_name": "Contoso Cloud Systems",
+  "vendor_tax_id": null
+}

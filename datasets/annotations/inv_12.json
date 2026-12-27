@@ -1,0 +1,88 @@
+{
+  "currency": "INR",
+  "customer_name": "Enterprise Demo Holdings",
+  "document_kind": "INVOICE",
+  "document_number": "INV-INV-012",
+  "due_date": "2026-03-29",
+  "grand_total": {
+    "amount": "1908.23",
+    "currency": "INR"
+  },
+  "header_discount": null,
+  "issue_date": "2026-02-27",
+  "line_items": [
+    {
+      "description": "Synthetic Service Item 01",
+      "discount": null,
+      "line_number": 1,
+      "line_total": {
+        "amount": "258.00",
+        "currency": "INR"
+      },
+      "quantity": "3",
+      "tax_rate": "0.10",
+      "unit_price": {
+        "amount": "86.00",
+        "currency": "INR"
+      }
+    },
+    {
+      "description": "Synthetic Service Item 02",
+      "discount": null,
+      "line_number": 2,
+      "line_total": {
+        "amount": "498.50",
+        "currency": "INR"
+      },
+      "quantity": "2",
+      "tax_rate": "0.10",
+      "unit_price": {
+        "amount": "249.25",
+        "currency": "INR"
+      }
+    },
+    {
+      "description": "Synthetic Service Item 03",
+      "discount": null,
+      "line_number": 3,
+      "line_total": {
+        "amount": "46.25",
+        "currency": "INR"
+      },
+      "quantity": "1",
+      "tax_rate": "0.10",
+      "unit_price": {
+        "amount": "46.25",
+        "currency": "INR"
+      }
+    },
+    {
+      "description": "Synthetic Service Item 04",
+      "discount": null,
+      "line_number": 4,
+      "line_total": {
+        "amount": "932.00",
+        "currency": "INR"
+      },
+      "quantity": "4",
+      "tax_rate": "0.10",
+      "unit_price": {
+        "amount": "233.00",
+        "currency": "INR"
+      }
+    }
+  ],
+  "po_number": "PO-79822",
+  "schema_version": "invoice_v1",
+  "shipping": null,
+  "subtotal": {
+    "amount": "1734.75",
+    "currency": "INR"
+  },
+  "tax_total": {
+    "amount": "173.48",
+    "currency": "INR"
+  },
+  "vendor_name": "Northwind Logistics Ltd",
+  "vendor_tax_id": null
+}

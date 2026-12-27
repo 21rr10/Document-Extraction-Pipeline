@@ -1,0 +1,88 @@
+{
+  "currency": "USD",
+  "customer_name": "Enterprise Demo Holdings",
+  "document_kind": "INVOICE",
+  "document_number": "INV-INV-010",
+  "due_date": "2026-03-30",
+  "grand_total": {
+    "amount": "1199.83",
+    "currency": "USD"
+  },
+  "header_discount": null,
+  "issue_date": "2026-02-28",
+  "line_items": [
+    {
+      "description": "Synthetic Service Item 01",
+      "discount": null,
+      "line_number": 1,
+      "line_total": {
+        "amount": "160.50",
+        "currency": "USD"
+      },
+      "quantity": "3",
+      "tax_rate": "0.10",
+      "unit_price": {
+        "amount": "53.50",
+        "currency": "USD"
+      }
+    },
+    {
+      "description": "Synthetic Service Item 02",
+      "discount": null,
+      "line_number": 2,
+      "line_total": {
+        "amount": "262.00",
+        "currency": "USD"
+      },
+      "quantity": "4",
+      "tax_rate": "0.10",
+      "unit_price": {
+        "amount": "65.50",
+        "currency": "USD"
+      }
+    },
+    {
+      "description": "Synthetic Service Item 03",
+      "discount": null,
+      "line_number": 3,
+      "line_total": {
+        "amount": "209.25",
+        "currency": "USD"
+      },
+      "quantity": "1",
+      "tax_rate": "0.10",
+      "unit_price": {
+        "amount": "209.25",
+        "currency": "USD"
+      }
+    },
+    {
+      "description": "Synthetic Service Item 04",
+      "discount": null,
+      "line_number": 4,
+      "line_total": {
+        "amount": "459.00",
+        "currency": "USD"
+      },
+      "quantity": "3",
+      "tax_rate": "0.10",
+      "unit_price": {
+        "amount": "153.00",
+        "currency": "USD"
+      }
+    }
+  ],
+  "po_number": "PO-76542",
+  "schema_version": "invoice_v1",
+  "shipping": null,
+  "subtotal": {
+    "amount": "1090.75",
+    "currency": "USD"
+  },
+  "tax_total": {
+    "amount": "109.08",
+    "currency": "USD"
+  },
+  "vendor_name": "Stark Components Inc",
+  "vendor_tax_id": null
+}

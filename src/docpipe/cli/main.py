@@ -12,6 +12,7 @@ from pydantic import BaseModel
 from docpipe.domain.schemas.financial_statement_v1 import FinancialStatementV1
 from docpipe.domain.schemas.generic_form_v1 import GenericFormV1
 from docpipe.domain.schemas.invoice_v1 import InvoiceDocumentV1
+from docpipe.eval.dataset_loader import verify_dataset
 
 app = typer.Typer(
     name="docpipe",
@@ -19,7 +20,9 @@ app = typer.Typer(
     no_args_is_help=True,
 )
 schemas_app = typer.Typer(help="Inspect and export versioned JSON Schemas.")
+dataset_app = typer.Typer(help="Verify golden dataset manifests and integrity.")
 app.add_typer(schemas_app, name="schemas")
+app.add_typer(dataset_app, name="dataset")
 
 SCHEMA_REGISTRY: dict[str, type[BaseModel]] = {
     "invoice_v1": InvoiceDocumentV1,
@@ -51,3 +54,18 @@ def schemas_export(
     written = export_schemas(output_dir)
     for path in written:
         typer.echo(f"Exported {path}")
+
+
+@dataset_app.command("verify")
+def dataset_verify(
+    manifest: Annotated[
+        Path,
+        typer.Option("--manifest", "-m", help="Path to dataset manifest.json."),
+    ] = Path("datasets/manifest.json"),
+) -> None:
+    """Verify fixture SHA-256 checksums, PII flags, schemas, and math invariants."""
+    report = verify_dataset(manifest)
+    typer.echo(
+        f"Verified {report.total_entries} entries "
+        f"({report.adversarial_count} adversarial) | splits={report.split_counts}"
+    )

@@ -1,0 +1,73 @@
+{
+  "currency": "EUR",
+  "customer_name": "Enterprise Demo Holdings",
+  "document_kind": "INVOICE",
+  "document_number": "INV-EDGE-003",
+  "due_date": "2026-03-13",
+  "grand_total": {
+    "amount": "1937.56",
+    "currency": "EUR"
+  },
+  "header_discount": null,
+  "issue_date": "2026-02-11",
+  "line_items": [
+    {
+      "description": "Synthetic Service Item 01",
+      "discount": null,
+      "line_number": 1,
+      "line_total": {
+        "amount": "552.00",
+        "currency": "EUR"
+      },
+      "quantity": "4",
+      "tax_rate": "0.18",
+      "unit_price": {
+        "amount": "138.00",
+        "currency": "EUR"
+      }
+    },
+    {
+      "description": "Synthetic Service Item 02",
+      "discount": null,
+      "line_number": 2,
+      "line_total": {
+        "amount": "969.00",
+        "currency": "EUR"
+      },
+      "quantity": "4",
+      "tax_rate": "0.18",
+      "unit_price": {
+        "amount": "242.25",
+        "currency": "EUR"
+      }
+    },
+    {
+      "description": "Synthetic Service Item 03",
+      "discount": null,
+      "line_number": 3,
+      "line_total": {
+        "amount": "121.00",
+        "currency": "EUR"
+      },
+      "quantity": "4",
+      "tax_rate": "0.18",
+      "unit_price": {
+        "amount": "30.25",
+        "currency": "EUR"
+      }
+    }
+  ],
+  "po_number": "PO-45615",
+  "schema_version": "invoice_v1",
+  "shipping": null,
+  "subtotal": {
+    "amount": "1642.00",
+    "currency": "EUR"
+  },
+  "tax_total": {
+    "amount": "295.56",
+    "currency": "EUR"
+  },
+  "vendor_name": "Northwind Logistics Ltd",
+  "vendor_tax_id": null
+}

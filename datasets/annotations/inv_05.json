@@ -1,0 +1,58 @@
+{
+  "currency": "EUR",
+  "customer_name": "Enterprise Demo Holdings",
+  "document_kind": "INVOICE",
+  "document_number": "INV-INV-005",
+  "due_date": "2026-03-12",
+  "grand_total": {
+    "amount": "916.12",
+    "currency": "EUR"
+  },
+  "header_discount": null,
+  "issue_date": "2026-02-10",
+  "line_items": [
+    {
+      "description": "Synthetic Service Item 01",
+      "discount": null,
+      "line_number": 1,
+      "line_total": {
+        "amount": "122.50",
+        "currency": "EUR"
+      },
+      "quantity": "1",
+      "tax_rate": "0.05",
+      "unit_price": {
+        "amount": "122.50",
+        "currency": "EUR"
+      }
+    },
+    {
+      "description": "Synthetic Service Item 02",
+      "discount": null,
+      "line_number": 2,
+      "line_total": {
+        "amount": "750.00",
+        "currency": "EUR"
+      },
+      "quantity": "4",
+      "tax_rate": "0.05",
+      "unit_price": {
+        "amount": "187.50",
+        "currency": "EUR"
+      }
+    }
+  ],
+  "po_number": "PO-31319",
+  "schema_version": "invoice_v1",
+  "shipping": null,
+  "subtotal": {
+    "amount": "872.50",
+    "currency": "EUR"
+  },
+  "tax_total": {
+    "amount": "43.62",
+    "currency": "EUR"
+  },
+  "vendor_name": "Fabrikam Precision Parts",
+  "vendor_tax_id": null
+}

@@ -1,0 +1,58 @@
+{
+  "currency": "EUR",
+  "customer_name": "Enterprise Demo Holdings",
+  "document_kind": "INVOICE",
+  "document_number": "INV-SCAN-002",
+  "due_date": "2026-07-12",
+  "grand_total": {
+    "amount": "499.80",
+    "currency": "EUR"
+  },
+  "header_discount": null,
+  "issue_date": "2026-06-12",
+  "line_items": [
+    {
+      "description": "Synthetic Service Item 01",
+      "discount": null,
+      "line_number": 1,
+      "line_total": {
+        "amount": "257.50",
+        "currency": "EUR"
+      },
+      "quantity": "5",
+      "tax_rate": "0.05",
+      "unit_price": {
+        "amount": "51.50",
+        "currency": "EUR"
+      }
+    },
+    {
+      "description": "Synthetic Service Item 02",
+      "discount": null,
+      "line_number": 2,
+      "line_total": {
+        "amount": "218.50",
+        "currency": "EUR"
+      },
+      "quantity": "2",
+      "tax_rate": "0.05",
+      "unit_price": {
+        "amount": "109.25",
+        "currency": "EUR"
+      }
+    }
+  ],
+  "po_number": "PO-20198",
+  "schema_version": "invoice_v1",
+  "shipping": null,
+  "subtotal": {
+    "amount": "476.00",
+    "currency": "EUR"
+  },
+  "tax_total": {
+    "amount": "23.80",
+    "currency": "EUR"
+  },
+  "vendor_name": "Initech Software Corp",
+  "vendor_tax_id": null
+}

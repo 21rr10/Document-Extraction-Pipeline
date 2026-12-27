@@ -1,0 +1,58 @@
+{
+  "currency": "INR",
+  "customer_name": "Enterprise Demo Holdings",
+  "document_kind": "INVOICE",
+  "document_number": "INV-INV-002",
+  "due_date": "2026-02-15",
+  "grand_total": {
+    "amount": "324.75",
+    "currency": "INR"
+  },
+  "header_discount": null,
+  "issue_date": "2026-01-16",
+  "line_items": [
+    {
+      "description": "Synthetic Service Item 01",
+      "discount": null,
+      "line_number": 1,
+      "line_total": {
+        "amount": "168.50",
+        "currency": "INR"
+      },
+      "quantity": "2",
+      "tax_rate": "0.00",
+      "unit_price": {
+        "amount": "84.25",
+        "currency": "INR"
+      }
+    },
+    {
+      "description": "Synthetic Service Item 02",
+      "discount": null,
+      "line_number": 2,
+      "line_total": {
+        "amount": "156.25",
+        "currency": "INR"
+      },
+      "quantity": "5",
+      "tax_rate": "0.00",
+      "unit_price": {
+        "amount": "31.25",
+        "currency": "INR"
+      }
+    }
+  ],
+  "po_number": "PO-36062",
+  "schema_version": "invoice_v1",
+  "shipping": null,
+  "subtotal": {
+    "amount": "324.75",
+    "currency": "INR"
+  },
+  "tax_total": {
+    "amount": "0.00",
+    "currency": "INR"
+  },
+  "vendor_name": "Northwind Logistics Ltd",
+  "vendor_tax_id": null
+}

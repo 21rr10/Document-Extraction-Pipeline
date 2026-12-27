@@ -1,0 +1,448 @@
+{
+  "currency": "INR",
+  "customer_name": "Enterprise Demo Holdings",
+  "document_kind": "INVOICE",
+  "document_number": "INV-MP_INV-008",
+  "due_date": "2026-11-22",
+  "grand_total": {
+    "amount": "10902.50",
+    "currency": "INR"
+  },
+  "header_discount": null,
+  "issue_date": "2026-10-23",
+  "line_items": [
+    {
+      "description": "Synthetic Service Item 01",
+      "discount": null,
+      "line_number": 1,
+      "line_total": {
+        "amount": "126.50",
+        "currency": "INR"
+      },
+      "quantity": "2",
+      "tax_rate": "0.00",
+      "unit_price": {
+        "amount": "63.25",
+        "currency": "INR"
+      }
+    },
+    {
+      "description": "Synthetic Service Item 02",
+      "discount": null,
+      "line_number": 2,
+      "line_total": {
+        "amount": "138.00",
+        "currency": "INR"
+      },
+      "quantity": "3",
+      "tax_rate": "0.00",
+      "unit_price": {
+        "amount": "46.00",
+        "currency": "INR"
+      }
+    },
+    {
+      "description": "Synthetic Service Item 03",
+      "discount": null,
+      "line_number": 3,
+      "line_total": {
+        "amount": "167.50",
+        "currency": "INR"
+      },
+      "quantity": "1",
+      "tax_rate": "0.00",
+      "unit_price": {
+        "amount": "167.50",
+        "currency": "INR"
+      }
+    },
+    {
+      "description": "Synthetic Service Item 04",
+      "discount": null,
+      "line_number": 4,
+      "line_total": {
+        "amount": "886.25",
+        "currency": "INR"
+      },
+      "quantity": "5",
+      "tax_rate": "0.00",
+      "unit_price": {
+        "amount": "177.25",
+        "currency": "INR"
+      }
+    },
+    {
+      "description": "Synthetic Service Item 05",
+      "discount": null,
+      "line_number": 5,
+      "line_total": {
+        "amount": "446.50",
+        "currency": "INR"
+      },
+      "quantity": "2",
+      "tax_rate": "0.00",
+      "unit_price": {
+        "amount": "223.25",
+        "currency": "INR"
+      }
+    },
+    {
+      "description": "Synthetic Service Item 06",
+      "discount": null,
+      "line_number": 6,
+      "line_total": {
+        "amount": "562.00",
+        "currency": "INR"
+      },
+      "quantity": "4",
+      "tax_rate": "0.00",
+      "unit_price": {
+        "amount": "140.50",
+        "currency": "INR"
+      }
+    },
+    {
+      "description": "Synthetic Service Item 07",
+      "discount": null,
+      "line_number": 7,
+      "line_total": {
+        "amount": "735.75",
+        "currency": "INR"
+      },
+      "quantity": "3",
+      "tax_rate": "0.00",
+      "unit_price": {
+        "amount": "245.25",
+        "currency": "INR"
+      }
+    },
+    {
+      "description": "Synthetic Service Item 08",
+      "discount": null,
+      "line_number": 8,
+      "line_total": {
+        "amount": "413.00",
+        "currency": "INR"
+      },
+      "quantity": "4",
+      "tax_rate": "0.00",
+      "unit_price": {
+        "amount": "103.25",
+        "currency": "INR"
+      }
+    },
+    {
+      "description": "Synthetic Service Item 09",
+      "discount": null,
+      "line_number": 9,
+      "line_total": {
+        "amount": "201.25",
+        "currency": "INR"
+      },
+      "quantity": "5",
+      "tax_rate": "0.00",
+      "unit_price": {
+        "amount": "40.25",
+        "currency": "INR"
+      }
+    },
+    {
+      "description": "Synthetic Service Item 10",
+      "discount": null,
+      "line_number": 10,
+      "line_total": {
+        "amount": "220.00",
+        "currency": "INR"
+      },
+      "quantity": "1",
+      "tax_rate": "0.00",
+      "unit_price": {
+        "amount": "220.00",
+        "currency": "INR"
+      }
+    },
+    {
+      "description": "Synthetic Service Item 11",
+      "discount": null,
+      "line_number": 11,
+      "line_total": {
+        "amount": "184.50",
+        "currency": "INR"
+      },
+      "quantity": "2",
+      "tax_rate": "0.00",
+      "unit_price": {
+        "amount": "92.25",
+        "currency": "INR"
+      }
+    },
+    {
+      "description": "Synthetic Service Item 12",
+      "discount": null,
+      "line_number": 12,
+      "line_total": {
+        "amount": "65.00",
+        "currency": "INR"
+      },
+      "quantity": "1",
+      "tax_rate": "0.00",
+      "unit_price": {
+        "amount": "65.00",
+        "currency": "INR"
+      }
+    },
+    {
+      "description": "Synthetic Service Item 13",
+      "discount": null,
+      "line_number": 13,
+      "line_total": {
+        "amount": "332.00",
+        "currency": "INR"
+      },
+      "quantity": "2",
+      "tax_rate": "0.00",
+      "unit_price": {
+        "amount": "166.00",
+        "currency": "INR"
+      }
+    },
+    {
+      "description": "Synthetic Service Item 14",
+      "discount": null,
+      "line_number": 14,
+      "line_total": {
+        "amount": "51.00",
+        "currency": "INR"
+      },
+      "quantity": "2",
+      "tax_rate": "0.00",
+      "unit_price": {
+        "amount": "25.50",
+        "currency": "INR"
+      }
+    },
+    {
+      "description": "Synthetic Service Item 15",
+      "discount": null,
+      "line_number": 15,
+      "line_total": {
+        "amount": "805.00",
+        "currency": "INR"
+      },
+      "quantity": "4",
+      "tax_rate": "0.00",
+      "unit_price": {
+        "amount": "201.25",
+        "currency": "INR"
+      }
+    },
+    {
+      "description": "Synthetic Service Item 16",
+      "discount": null,
+      "line_number": 16,
+      "line_total": {
+        "amount": "396.00",
+        "currency": "INR"
+      },
+      "quantity": "4",
+      "tax_rate": "0.00",
+      "unit_price": {
+        "amount": "99.00",
+        "currency": "INR"
+      }
+    },
+    {
+      "description": "Synthetic Service Item 17",
+      "discount": null,
+      "line_number": 17,
+      "line_total": {
+        "amount": "196.50",
+        "currency": "INR"
+      },
+      "quantity": "2",
+      "tax_rate": "0.00",
+      "unit_price": {
+        "amount": "98.25",
+        "currency": "INR"
+      }
+    },
+    {
+      "description": "Synthetic Service Item 18",
+      "discount": null,
+      "line_number": 18,
+      "line_total": {
+        "amount": "613.50",
+        "currency": "INR"
+      },
+      "quantity": "3",
+      "tax_rate": "0.00",
+      "unit_price": {
+        "amount": "204.50",
+        "currency": "INR"
+      }
+    },
+    {
+      "description": "Synthetic Service Item 19",
+      "discount": null,
+      "line_number": 19,
+      "line_total": {
+        "amount": "200.00",
+        "currency": "INR"
+      },
+      "quantity": "1",
+      "tax_rate": "0.00",
+      "unit_price": {
+        "amount": "200.00",
+        "currency": "INR"
+      }
+    },
+    {
+      "description": "Synthetic Service Item 20",
+      "discount": null,
+      "line_number": 20,
+      "line_total": {
+        "amount": "678.75",
+        "currency": "INR"
+      },
+      "quantity": "3",
+      "tax_rate": "0.00",
+      "unit_price": {
+        "amount": "226.25",
+        "currency": "INR"
+      }
+    },
+    {
+      "description": "Synthetic Service Item 21",
+      "discount": null,
+      "line_number": 21,
+      "line_total": {
+        "amount": "970.00",
+        "currency": "INR"
+      },
+      "quantity": "5",
+      "tax_rate": "0.00",
+      "unit_price": {
+        "amount": "194.00",
+        "currency": "INR"
+      }
+    },
+    {
+      "description": "Synthetic Service Item 22",
+      "discount": null,
+      "line_number": 22,
+      "line_total": {
+        "amount": "217.00",
+        "currency": "INR"
+      },
+      "quantity": "4",
+      "tax_rate": "0.00",
+      "unit_price": {
+        "amount": "54.25",
+        "currency": "INR"
+      }
+    },
+    {
+      "description": "Synthetic Service Item 23",
+      "discount": null,
+      "line_number": 23,
+      "line_total": {
+        "amount": "380.00",
+        "currency": "INR"
+      },
+      "quantity": "2",
+      "tax_rate": "0.00",
+      "unit_price": {
+        "amount": "190.00",
+        "currency": "INR"
+      }
+    },
+    {
+      "description": "Synthetic Service Item 24",
+      "discount": null,
+      "line_number": 24,
+      "line_total": {
+        "amount": "708.00",
+        "currency": "INR"
+      },
+      "quantity": "3",
+      "tax_rate": "0.00",
+      "unit_price": {
+        "amount": "236.00",
+        "currency": "INR"
+      }
+    },
+    {
+      "description": "Synthetic Service Item 25",
+      "discount": null,
+      "line_number": 25,
+      "line_total": {
+        "amount": "40.00",
+        "currency": "INR"
+      },
+      "quantity": "1",
+      "tax_rate": "0.00",
+      "unit_price": {
+        "amount": "40.00",
+        "currency": "INR"
+      }
+    },
+    {
+      "description": "Synthetic Service Item 26",
+      "discount": null,
+      "line_number": 26,
+      "line_total": {
+        "amount": "531.75",
+        "currency": "INR"
+      },
+      "quantity": "3",
+      "tax_rate": "0.00",
+      "unit_price": {
+        "amount": "177.25",
+        "currency": "INR"
+      }
+    },
+    {
+      "description": "Synthetic Service Item 27",
+      "discount": null,
+      "line_number": 27,
+      "line_total": {
+        "amount": "492.50",
+        "currency": "INR"
+      },
+      "quantity": "5",
+      "tax_rate": "0.00",
+      "unit_price": {
+        "amount": "98.50",
+        "currency": "INR"
+      }
+    },
+    {
+      "description": "Synthetic Service Item 28",
+      "discount": null,
+      "line_number": 28,
+      "line_total": {
+        "amount": "144.25",
+        "currency": "INR"
+      },
+      "quantity": "1",
+      "tax_rate": "0.00",
+      "unit_price": {
+        "amount": "144.25",
+        "currency": "INR"
+      }
+    }
+  ],
+  "po_number": "PO-49857",
+  "schema_version": "invoice_v1",
+  "shipping": null,
+  "subtotal": {
+    "amount": "10902.50",
+    "currency": "INR"
+  },
+  "tax_total": {
+    "amount": "0.00",
+    "currency": "INR"
+  },
+  "vendor_name": "Northwind Logistics Ltd",
+  "vendor_tax_id": null
+}

@@ -1,0 +1,58 @@
+{
+  "currency": "INR",
+  "customer_name": "Enterprise Demo Holdings",
+  "document_kind": "INVOICE",
+  "document_number": "INV-HW-002",
+  "due_date": "2026-08-20",
+  "grand_total": {
+    "amount": "638.50",
+    "currency": "INR"
+  },
+  "header_discount": null,
+  "issue_date": "2026-07-21",
+  "line_items": [
+    {
+      "description": "Synthetic Service Item 01",
+      "discount": null,
+      "line_number": 1,
+      "line_total": {
+        "amount": "73.50",
+        "currency": "INR"
+      },
+      "quantity": "1",
+      "tax_rate": "0.00",
+      "unit_price": {
+        "amount": "73.50",
+        "currency": "INR"
+      }
+    },
+    {
+      "description": "Synthetic Service Item 02",
+      "discount": null,
+      "line_number": 2,
+      "line_total": {
+        "amount": "565.00",
+        "currency": "INR"
+      },
+      "quantity": "4",
+      "tax_rate": "0.00",
+      "unit_price": {
+        "amount": "141.25",
+        "currency": "INR"
+      }
+    }
+  ],
+  "po_number": "PO-86491",
+  "schema_version": "invoice_v1",
+  "shipping": null,
+  "subtotal": {
+    "amount": "638.50",
+    "currency": "INR"
+  },
+  "tax_total": {
+    "amount": "0.00",
+    "currency": "INR"
+  },
+  "vendor_name": "Initech Software Corp",
+  "vendor_tax_id": null
+}

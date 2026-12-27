@@ -1,0 +1,93 @@
+{
+  "currency": "INR",
+  "entity_name": "Contoso Cloud Systems Group",
+  "line_items": [
+    {
+      "amount": {
+        "amount": "400",
+        "currency": "INR"
+      },
+      "is_total": false,
+      "label": "Cash and Equivalents",
+      "page_number": 1,
+      "prior_period_amount": null,
+      "section": "Assets"
+    },
+    {
+      "amount": {
+        "amount": "122",
+        "currency": "INR"
+      },
+      "is_total": false,
+      "label": "Accounts Receivable",
+      "page_number": 1,
+      "prior_period_amount": null,
+      "section": "Assets"
+    },
+    {
+      "amount": {
+        "amount": "1079",
+        "currency": "INR"
+      },
+      "is_total": false,
+      "label": "Property and Equipment",
+      "page_number": 2,
+      "prior_period_amount": null,
+      "section": "Assets"
+    },
+    {
+      "amount": {
+        "amount": "1601",
+        "currency": "INR"
+      },
+      "is_total": true,
+      "label": "Total Assets",
+      "page_number": 3,
+      "prior_period_amount": null,
+      "section": "Assets"
+    },
+    {
+      "amount": {
+        "amount": "546",
+        "currency": "INR"
+      },
+      "is_total": true,
+      "label": "Total Liabilities",
+      "page_number": 3,
+      "prior_period_amount": null,
+      "section": "Liabilities"
+    },
+    {
+      "amount": {
+        "amount": "1055",
+        "currency": "INR"
+      },
+      "is_total": true,
+      "label": "Total Equity",
+      "page_number": 3,
+      "prior_period_amount": null,
+      "section": "Equity"
+    }
+  ],
+  "net_income": null,
+  "page_count": 3,
+  "period_end": "2026-09-30",
+  "period_start": null,
+  "rounding_note": null,
+  "scale_unit": "BILLIONS",
+  "schema_version": "financial_statement_v1",
+  "statement_type": "BALANCE_SHEET",
+  "total_assets": {
+    "amount": "1601",
+    "currency": "INR"
+  },
+  "total_equity": {
+    "amount": "1055",
+    "currency": "INR"
+  },
+  "total_liabilities": {
+    "amount": "546",
+    "currency": "INR"
+  },
+  "total_revenue": null
+}

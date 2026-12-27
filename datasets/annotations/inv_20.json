@@ -1,0 +1,88 @@
+{
+  "currency": "INR",
+  "customer_name": "Enterprise Demo Holdings",
+  "document_kind": "INVOICE",
+  "document_number": "INV-INV-020",
+  "due_date": "2026-11-11",
+  "grand_total": {
+    "amount": "641.63",
+    "currency": "INR"
+  },
+  "header_discount": null,
+  "issue_date": "2026-10-12",
+  "line_items": [
+    {
+      "description": "Synthetic Service Item 01",
+      "discount": null,
+      "line_number": 1,
+      "line_total": {
+        "amount": "147.00",
+        "currency": "INR"
+      },
+      "quantity": "2",
+      "tax_rate": "0.18",
+      "unit_price": {
+        "amount": "73.50",
+        "currency": "INR"
+      }
+    },
+    {
+      "description": "Synthetic Service Item 02",
+      "discount": null,
+      "line_number": 2,
+      "line_total": {
+        "amount": "78.50",
+        "currency": "INR"
+      },
+      "quantity": "2",
+      "tax_rate": "0.18",
+      "unit_price": {
+        "amount": "39.25",
+        "currency": "INR"
+      }
+    },
+    {
+      "description": "Synthetic Service Item 03",
+      "discount": null,
+      "line_number": 3,
+      "line_total": {
+        "amount": "201.25",
+        "currency": "INR"
+      },
+      "quantity": "5",
+      "tax_rate": "0.18",
+      "unit_price": {
+        "amount": "40.25",
+        "currency": "INR"
+      }
+    },
+    {
+      "description": "Synthetic Service Item 04",
+      "discount": null,
+      "line_number": 4,
+      "line_total": {
+        "amount": "117.00",
+        "currency": "INR"
+      },
+      "quantity": "3",
+      "tax_rate": "0.18",
+      "unit_price": {
+        "amount": "39.00",
+        "currency": "INR"
+      }
+    }
+  ],
+  "po_number": "PO-86569",
+  "schema_version": "invoice_v1",
+  "shipping": null,
+  "subtotal": {
+    "amount": "543.75",
+    "currency": "INR"
+  },
+  "tax_total": {
+    "amount": "97.88",
+    "currency": "INR"
+  },
+  "vendor_name": "Stark Components Inc",
+  "vendor_tax_id": null
+}

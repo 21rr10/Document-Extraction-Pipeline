@@ -1,0 +1,58 @@
+{
+  "currency": "EUR",
+  "customer_name": "Enterprise Demo Holdings",
+  "document_kind": "INVOICE",
+  "document_number": "INV-INV-015",
+  "due_date": "2026-02-16",
+  "grand_total": {
+    "amount": "820.05",
+    "currency": "EUR"
+  },
+  "header_discount": null,
+  "issue_date": "2026-01-17",
+  "line_items": [
+    {
+      "description": "Synthetic Service Item 01",
+      "discount": null,
+      "line_number": 1,
+      "line_total": {
+        "amount": "156.00",
+        "currency": "EUR"
+      },
+      "quantity": "1",
+      "tax_rate": "0.10",
+      "unit_price": {
+        "amount": "156.00",
+        "currency": "EUR"
+      }
+    },
+    {
+      "description": "Synthetic Service Item 02",
+      "discount": null,
+      "line_number": 2,
+      "line_total": {
+        "amount": "589.50",
+        "currency": "EUR"
+      },
+      "quantity": "3",
+      "tax_rate": "0.10",
+      "unit_price": {
+        "amount": "196.50",
+        "currency": "EUR"
+      }
+    }
+  ],
+  "po_number": "PO-38080",
+  "schema_version": "invoice_v1",
+  "shipping": null,
+  "subtotal": {
+    "amount": "745.50",
+    "currency": "EUR"
+  },
+  "tax_total": {
+    "amount": "74.55",
+    "currency": "EUR"
+  },
+  "vendor_name": "Northwind Logistics Ltd",
+  "vendor_tax_id": null
+}

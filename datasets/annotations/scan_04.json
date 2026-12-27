@@ -1,0 +1,58 @@
+{
+  "currency": "EUR",
+  "customer_name": "Enterprise Demo Holdings",
+  "document_kind": "INVOICE",
+  "document_number": "INV-SCAN-004",
+  "due_date": "2026-10-31",
+  "grand_total": {
+    "amount": "379.50",
+    "currency": "EUR"
+  },
+  "header_discount": null,
+  "issue_date": "2026-10-01",
+  "line_items": [
+    {
+      "description": "Synthetic Service Item 01",
+      "discount": null,
+      "line_number": 1,
+      "line_total": {
+        "amount": "142.50",
+        "currency": "EUR"
+      },
+      "quantity": "3",
+      "tax_rate": "0.00",
+      "unit_price": {
+        "amount": "47.50",
+        "currency": "EUR"
+      }
+    },
+    {
+      "description": "Synthetic Service Item 02",
+      "discount": null,
+      "line_number": 2,
+      "line_total": {
+        "amount": "237.00",
+        "currency": "EUR"
+      },
+      "quantity": "1",
+      "tax_rate": "0.00",
+      "unit_price": {
+        "amount": "237.00",
+        "currency": "EUR"
+      }
+    }
+  ],
+  "po_number": "PO-82938",
+  "schema_version": "invoice_v1",
+  "shipping": null,
+  "subtotal": {
+    "amount": "379.50",
+    "currency": "EUR"
+  },
+  "tax_total": {
+    "amount": "0.00",
+    "currency": "EUR"
+  },
+  "vendor_name": "Stark Components Inc",
+  "vendor_tax_id": null
+}

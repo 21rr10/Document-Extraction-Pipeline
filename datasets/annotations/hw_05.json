@@ -1,0 +1,88 @@
+{
+  "currency": "GBP",
+  "customer_name": "Enterprise Demo Holdings",
+  "document_kind": "INVOICE",
+  "document_number": "INV-HW-005",
+  "due_date": "2026-09-08",
+  "grand_total": {
+    "amount": "1738.28",
+    "currency": "GBP"
+  },
+  "header_discount": null,
+  "issue_date": "2026-08-09",
+  "line_items": [
+    {
+      "description": "Synthetic Service Item 01",
+      "discount": null,
+      "line_number": 1,
+      "line_total": {
+        "amount": "162.50",
+        "currency": "GBP"
+      },
+      "quantity": "2",
+      "tax_rate": "0.05",
+      "unit_price": {
+        "amount": "81.25",
+        "currency": "GBP"
+      }
+    },
+    {
+      "description": "Synthetic Service Item 02",
+      "discount": null,
+      "line_number": 2,
+      "line_total": {
+        "amount": "857.50",
+        "currency": "GBP"
+      },
+      "quantity": "5",
+      "tax_rate": "0.05",
+      "unit_price": {
+        "amount": "171.50",
+        "currency": "GBP"
+      }
+    },
+    {
+      "description": "Synthetic Service Item 03",
+      "discount": null,
+      "line_number": 3,
+      "line_total": {
+        "amount": "575.00",
+        "currency": "GBP"
+      },
+      "quantity": "5",
+      "tax_rate": "0.05",
+      "unit_price": {
+        "amount": "115.00",
+        "currency": "GBP"
+      }
+    },
+    {
+      "description": "Synthetic Service Item 04",
+      "discount": null,
+      "line_number": 4,
+      "line_total": {
+        "amount": "60.50",
+        "currency": "GBP"
+      },
+      "quantity": "2",
+      "tax_rate": "0.05",
+      "unit_price": {
+        "amount": "30.25",
+        "currency": "GBP"
+      }
+    }
+  ],
+  "po_number": "PO-86561",
+  "schema_version": "invoice_v1",
+  "shipping": null,
+  "subtotal": {
+    "amount": "1655.50",
+    "currency": "GBP"
+  },
+  "tax_total": {
+    "amount": "82.78",
+    "currency": "GBP"
+  },
+  "vendor_name": "Fabrikam Precision Parts",
+  "vendor_tax_id": null
+}

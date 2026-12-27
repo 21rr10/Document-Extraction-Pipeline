@@ -1,0 +1,73 @@
+{
+  "currency": "INR",
+  "customer_name": "Enterprise Demo Holdings",
+  "document_kind": "CREDIT_NOTE",
+  "document_number": "INV-EDGE-004",
+  "due_date": "2026-10-26",
+  "grand_total": {
+    "amount": "1896.40",
+    "currency": "INR"
+  },
+  "header_discount": null,
+  "issue_date": "2026-09-26",
+  "line_items": [
+    {
+      "description": "Synthetic Service Item 01",
+      "discount": null,
+      "line_number": 1,
+      "line_total": {
+        "amount": "91.50",
+        "currency": "INR"
+      },
+      "quantity": "3",
+      "tax_rate": "0.10",
+      "unit_price": {
+        "amount": "30.50",
+        "currency": "INR"
+      }
+    },
+    {
+      "description": "Synthetic Service Item 02",
+      "discount": null,
+      "line_number": 2,
+      "line_total": {
+        "amount": "912.50",
+        "currency": "INR"
+      },
+      "quantity": "5",
+      "tax_rate": "0.10",
+      "unit_price": {
+        "amount": "182.50",
+        "currency": "INR"
+      }
+    },
+    {
+      "description": "Synthetic Service Item 03",
+      "discount": null,
+      "line_number": 3,
+      "line_total": {
+        "amount": "720.00",
+        "currency": "INR"
+      },
+      "quantity": "4",
+      "tax_rate": "0.10",
+      "unit_price": {
+        "amount": "180.00",
+        "currency": "INR"
+      }
+    }
+  ],
+  "po_number": null,
+  "schema_version": "invoice_v1",
+  "shipping": null,
+  "subtotal": {
+    "amount": "1724.00",
+    "currency": "INR"
+  },
+  "tax_total": {
+    "amount": "172.40",
+    "currency": "INR"
+  },
+  "vendor_name": "Globex Industrial Supply",
+  "vendor_tax_id": null
+}

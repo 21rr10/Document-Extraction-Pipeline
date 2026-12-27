@@ -1,0 +1,448 @@
+{
+  "currency": "USD",
+  "customer_name": "Enterprise Demo Holdings",
+  "document_kind": "INVOICE",
+  "document_number": "INV-MP_INV-002",
+  "due_date": "2026-09-04",
+  "grand_total": {
+    "amount": "12098.63",
+    "currency": "USD"
+  },
+  "header_discount": null,
+  "issue_date": "2026-08-05",
+  "line_items": [
+    {
+      "description": "Synthetic Service Item 01",
+      "discount": null,
+      "line_number": 1,
+      "line_total": {
+        "amount": "25.50",
+        "currency": "USD"
+      },
+      "quantity": "1",
+      "tax_rate": "0.10",
+      "unit_price": {
+        "amount": "25.50",
+        "currency": "USD"
+      }
+    },
+    {
+      "description": "Synthetic Service Item 02",
+      "discount": null,
+      "line_number": 2,
+      "line_total": {
+        "amount": "377.00",
+        "currency": "USD"
+      },
+      "quantity": "2",
+      "tax_rate": "0.10",
+      "unit_price": {
+        "amount": "188.50",
+        "currency": "USD"
+      }
+    },
+    {
+      "description": "Synthetic Service Item 03",
+      "discount": null,
+      "line_number": 3,
+      "line_total": {
+        "amount": "429.00",
+        "currency": "USD"
+      },
+      "quantity": "2",
+      "tax_rate": "0.10",
+      "unit_price": {
+        "amount": "214.50",
+        "currency": "USD"
+      }
+    },
+    {
+      "description": "Synthetic Service Item 04",
+      "discount": null,
+      "line_number": 4,
+      "line_total": {
+        "amount": "1027.50",
+        "currency": "USD"
+      },
+      "quantity": "5",
+      "tax_rate": "0.10",
+      "unit_price": {
+        "amount": "205.50",
+        "currency": "USD"
+      }
+    },
+    {
+      "description": "Synthetic Service Item 05",
+      "discount": null,
+      "line_number": 5,
+      "line_total": {
+        "amount": "135.00",
+        "currency": "USD"
+      },
+      "quantity": "5",
+      "tax_rate": "0.10",
+      "unit_price": {
+        "amount": "27.00",
+        "currency": "USD"
+      }
+    },
+    {
+      "description": "Synthetic Service Item 06",
+      "discount": null,
+      "line_number": 6,
+      "line_total": {
+        "amount": "201.00",
+        "currency": "USD"
+      },
+      "quantity": "1",
+      "tax_rate": "0.10",
+      "unit_price": {
+        "amount": "201.00",
+        "currency": "USD"
+      }
+    },
+    {
+      "description": "Synthetic Service Item 07",
+      "discount": null,
+      "line_number": 7,
+      "line_total": {
+        "amount": "172.50",
+        "currency": "USD"
+      },
+      "quantity": "5",
+      "tax_rate": "0.10",
+      "unit_price": {
+        "amount": "34.50",
+        "currency": "USD"
+      }
+    },
+    {
+      "description": "Synthetic Service Item 08",
+      "discount": null,
+      "line_number": 8,
+      "line_total": {
+        "amount": "830.00",
+        "currency": "USD"
+      },
+      "quantity": "5",
+      "tax_rate": "0.10",
+      "unit_price": {
+        "amount": "166.00",
+        "currency": "USD"
+      }
+    },
+    {
+      "description": "Synthetic Service Item 09",
+      "discount": null,
+      "line_number": 9,
+      "line_total": {
+        "amount": "228.00",
+        "currency": "USD"
+      },
+      "quantity": "4",
+      "tax_rate": "0.10",
+      "unit_price": {
+        "amount": "57.00",
+        "currency": "USD"
+      }
+    },
+    {
+      "description": "Synthetic Service Item 10",
+      "discount": null,
+      "line_number": 10,
+      "line_total": {
+        "amount": "354.00",
+        "currency": "USD"
+      },
+      "quantity": "3",
+      "tax_rate": "0.10",
+      "unit_price": {
+        "amount": "118.00",
+        "currency": "USD"
+      }
+    },
+    {
+      "description": "Synthetic Service Item 11",
+      "discount": null,
+      "line_number": 11,
+      "line_total": {
+        "amount": "234.75",
+        "currency": "USD"
+      },
+      "quantity": "3",
+      "tax_rate": "0.10",
+      "unit_price": {
+        "amount": "78.25",
+        "currency": "USD"
+      }
+    },
+    {
+      "description": "Synthetic Service Item 12",
+      "discount": null,
+      "line_number": 12,
+      "line_total": {
+        "amount": "390.00",
+        "currency": "USD"
+      },
+      "quantity": "2",
+      "tax_rate": "0.10",
+      "unit_price": {
+        "amount": "195.00",
+        "currency": "USD"
+      }
+    },
+    {
+      "description": "Synthetic Service Item 13",
+      "discount": null,
+      "line_number": 13,
+      "line_total": {
+        "amount": "672.75",
+        "currency": "USD"
+      },
+      "quantity": "3",
+      "tax_rate": "0.10",
+      "unit_price": {
+        "amount": "224.25",
+        "currency": "USD"
+      }
+    },
+    {
+      "description": "Synthetic Service Item 14",
+      "discount": null,
+      "line_number": 14,
+      "line_total": {
+        "amount": "733.00",
+        "currency": "USD"
+      },
+      "quantity": "4",
+      "tax_rate": "0.10",
+      "unit_price": {
+        "amount": "183.25",
+        "currency": "USD"
+      }
+    },
+    {
+      "description": "Synthetic Service Item 15",
+      "discount": null,
+      "line_number": 15,
+      "line_total": {
+        "amount": "170.00",
+        "currency": "USD"
+      },
+      "quantity": "2",
+      "tax_rate": "0.10",
+      "unit_price": {
+        "amount": "85.00",
+        "currency": "USD"
+      }
+    },
+    {
+      "description": "Synthetic Service Item 16",
+      "discount": null,
+      "line_number": 16,
+      "line_total": {
+        "amount": "501.00",
+        "currency": "USD"
+      },
+      "quantity": "2",
+      "tax_rate": "0.10",
+      "unit_price": {
+        "amount": "250.50",
+        "currency": "USD"
+      }
+    },
+    {
+      "description": "Synthetic Service Item 17",
+      "discount": null,
+      "line_number": 17,
+      "line_total": {
+        "amount": "70.25",
+        "currency": "USD"
+      },
+      "quantity": "1",
+      "tax_rate": "0.10",
+      "unit_price": {
+        "amount": "70.25",
+        "currency": "USD"
+      }
+    },
+    {
+      "description": "Synthetic Service Item 18",
+      "discount": null,
+      "line_number": 18,
+      "line_total": {
+        "amount": "676.50",
+        "currency": "USD"
+      },
+      "quantity": "3",
+      "tax_rate": "0.10",
+      "unit_price": {
+        "amount": "225.50",
+        "currency": "USD"
+      }
+    },
+    {
+      "description": "Synthetic Service Item 19",
+      "discount": null,
+      "line_number": 19,
+      "line_total": {
+        "amount": "186.00",
+        "currency": "USD"
+      },
+      "quantity": "2",
+      "tax_rate": "0.10",
+      "unit_price": {
+        "amount": "93.00",
+        "currency": "USD"
+      }
+    },
+    {
+      "description": "Synthetic Service Item 20",
+      "discount": null,
+      "line_number": 20,
+      "line_total": {
+        "amount": "122.00",
+        "currency": "USD"
+      },
+      "quantity": "1",
+      "tax_rate": "0.10",
+      "unit_price": {
+        "amount": "122.00",
+        "currency": "USD"
+      }
+    },
+    {
+      "description": "Synthetic Service Item 21",
+      "discount": null,
+      "line_number": 21,
+      "line_total": {
+        "amount": "324.00",
+        "currency": "USD"
+      },
+      "quantity": "4",
+      "tax_rate": "0.10",
+      "unit_price": {
+        "amount": "81.00",
+        "currency": "USD"
+      }
+    },
+    {
+      "description": "Synthetic Service Item 22",
+      "discount": null,
+      "line_number": 22,
+      "line_total": {
+        "amount": "458.00",
+        "currency": "USD"
+      },
+      "quantity": "4",
+      "tax_rate": "0.10",
+      "unit_price": {
+        "amount": "114.50",
+        "currency": "USD"
+      }
+    },
+    {
+      "description": "Synthetic Service Item 23",
+      "discount": null,
+      "line_number": 23,
+      "line_total": {
+        "amount": "164.00",
+        "currency": "USD"
+      },
+      "quantity": "2",
+      "tax_rate": "0.10",
+      "unit_price": {
+        "amount": "82.00",
+        "currency": "USD"
+      }
+    },
+    {
+      "description": "Synthetic Service Item 24",
+      "discount": null,
+      "line_number": 24,
+      "line_total": {
+        "amount": "255.00",
+        "currency": "USD"
+      },
+      "quantity": "2",
+      "tax_rate": "0.10",
+      "unit_price": {
+        "amount": "127.50",
+        "currency": "USD"
+      }
+    },
+    {
+      "description": "Synthetic Service Item 25",
+      "discount": null,
+      "line_number": 25,
+      "line_total": {
+        "amount": "738.00",
+        "currency": "USD"
+      },
+      "quantity": "3",
+      "tax_rate": "0.10",
+      "unit_price": {
+        "amount": "246.00",
+        "currency": "USD"
+      }
+    },
+    {
+      "description": "Synthetic Service Item 26",
+      "discount": null,
+      "line_number": 26,
+      "line_total": {
+        "amount": "342.75",
+        "currency": "USD"
+      },
+      "quantity": "3",
+      "tax_rate": "0.10",
+      "unit_price": {
+        "amount": "114.25",
+        "currency": "USD"
+      }
+    },
+    {
+      "description": "Synthetic Service Item 27",
+      "discount": null,
+      "line_number": 27,
+      "line_total": {
+        "amount": "636.25",
+        "currency": "USD"
+      },
+      "quantity": "5",
+      "tax_rate": "0.10",
+      "unit_price": {
+        "amount": "127.25",
+        "currency": "USD"
+      }
+    },
+    {
+      "description": "Synthetic Service Item 28",
+      "discount": null,
+      "line_number": 28,
+      "line_total": {
+        "amount": "545.00",
+        "currency": "USD"
+      },
+      "quantity": "5",
+      "tax_rate": "0.10",
+      "unit_price": {
+        "amount": "109.00",
+        "currency": "USD"
+      }
+    }
+  ],
+  "po_number": "PO-25118",
+  "schema_version": "invoice_v1",
+  "shipping": null,
+  "subtotal": {
+    "amount": "10998.75",
+    "currency": "USD"
+  },
+  "tax_total": {
+    "amount": "1099.88",
+    "currency": "USD"
+  },
+  "vendor_name": "Northwind Logistics Ltd",
+  "vendor_tax_id": null
+}

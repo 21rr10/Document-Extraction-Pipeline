@@ -1,0 +1,93 @@
+{
+  "currency": "USD",
+  "entity_name": "Contoso Cloud Systems Group",
+  "line_items": [
+    {
+      "amount": {
+        "amount": "194",
+        "currency": "USD"
+      },
+      "is_total": false,
+      "label": "Cash and Equivalents",
+      "page_number": 1,
+      "prior_period_amount": null,
+      "section": "Assets"
+    },
+    {
+      "amount": {
+        "amount": "367",
+        "currency": "USD"
+      },
+      "is_total": false,
+      "label": "Accounts Receivable",
+      "page_number": 1,
+      "prior_period_amount": null,
+      "section": "Assets"
+    },
+    {
+      "amount": {
+        "amount": "253",
+        "currency": "USD"
+      },
+      "is_total": false,
+      "label": "Property and Equipment",
+      "page_number": 2,
+      "prior_period_amount": null,
+      "section": "Assets"
+    },
+    {
+      "amount": {
+        "amount": "814",
+        "currency": "USD"
+      },
+      "is_total": true,
+      "label": "Total Assets",
+      "page_number": 2,
+      "prior_period_amount": null,
+      "section": "Assets"
+    },
+    {
+      "amount": {
+        "amount": "393",
+        "currency": "USD"
+      },
+      "is_total": true,
+      "label": "Total Liabilities",
+      "page_number": 2,
+      "prior_period_amount": null,
+      "section": "Liabilities"
+    },
+    {
+      "amount": {
+        "amount": "421",
+        "currency": "USD"
+      },
+      "is_total": true,
+      "label": "Total Equity",
+      "page_number": 2,
+      "prior_period_amount": null,
+      "section": "Equity"
+    }
+  ],
+  "net_income": null,
+  "page_count": 2,
+  "period_end": "2026-09-30",
+  "period_start": null,
+  "rounding_note": null,
+  "scale_unit": "THOUSANDS",
+  "schema_version": "financial_statement_v1",
+  "statement_type": "BALANCE_SHEET",
+  "total_assets": {
+    "amount": "814",
+    "currency": "USD"
+  },
+  "total_equity": {
+    "amount": "421",
+    "currency": "USD"
+  },
+  "total_liabilities": {
+    "amount": "393",
+    "currency": "USD"
+  },
+  "total_revenue": null
+}

@@ -1,0 +1,103 @@
+{
+  "currency": "GBP",
+  "customer_name": "Enterprise Demo Holdings",
+  "document_kind": "INVOICE",
+  "document_number": "INV-SCAN-006",
+  "due_date": "2026-05-27",
+  "grand_total": {
+    "amount": "2717.00",
+    "currency": "GBP"
+  },
+  "header_discount": null,
+  "issue_date": "2026-04-27",
+  "line_items": [
+    {
+      "description": "Synthetic Service Item 01",
+      "discount": null,
+      "line_number": 1,
+      "line_total": {
+        "amount": "349.00",
+        "currency": "GBP"
+      },
+      "quantity": "2",
+      "tax_rate": "0.00",
+      "unit_price": {
+        "amount": "174.50",
+        "currency": "GBP"
+      }
+    },
+    {
+      "description": "Synthetic Service Item 02",
+      "discount": null,
+      "line_number": 2,
+      "line_total": {
+        "amount": "348.00",
+        "currency": "GBP"
+      },
+      "quantity": "2",
+      "tax_rate": "0.00",
+      "unit_price": {
+        "amount": "174.00",
+        "currency": "GBP"
+      }
+    },
+    {
+      "description": "Synthetic Service Item 03",
+      "discount": null,
+      "line_number": 3,
+      "line_total": {
+        "amount": "354.75",
+        "currency": "GBP"
+      },
+      "quantity": "3",
+      "tax_rate": "0.00",
+      "unit_price": {
+        "amount": "118.25",
+        "currency": "GBP"
+      }
+    },
+    {
+      "description": "Synthetic Service Item 04",
+      "discount": null,
+      "line_number": 4,
+      "line_total": {
+        "amount": "1076.25",
+        "currency": "GBP"
+      },
+      "quantity": "5",
+      "tax_rate": "0.00",
+      "unit_price": {
+        "amount": "215.25",
+        "currency": "GBP"
+      }
+    },
+    {
+      "description": "Synthetic Service Item 05",
+      "discount": null,
+      "line_number": 5,
+      "line_total": {
+        "amount": "589.00",
+        "currency": "GBP"
+      },
+      "quantity": "4",
+      "tax_rate": "0.00",
+      "unit_price": {
+        "amount": "147.25",
+        "currency": "GBP"
+      }
+    }
+  ],
+  "po_number": "PO-32335",
+  "schema_version": "invoice_v1",
+  "shipping": null,
+  "subtotal": {
+    "amount": "2717.00",
+    "currency": "GBP"
+  },
+  "tax_total": {
+    "amount": "0.00",
+    "currency": "GBP"
+  },
+  "vendor_name": "Stark Components Inc",
+  "vendor_tax_id": null
+}
