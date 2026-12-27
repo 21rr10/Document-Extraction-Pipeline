@@ -75,7 +75,7 @@ mypy_path = "src"
 packages = ["docpipe"]
 
 [[tool.mypy.overrides]]
-module = ["pypdfium2", "docling.*", "google", "google.*"]
+module = ["pypdfium2", "docling.*", "google", "google.*", "duckdb"]
 ignore_missing_imports = true
 
 [tool.pytest.ini_options]
