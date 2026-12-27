@@ -1,0 +1,30 @@
+# Pinned Promptfoo evaluation matrix configuration (optional local CLI runner).
+# Core CI regression gates stay in native Python (src/docpipe/eval/).
+description: "DocPipe model-tier extraction benchmark (synthetic dev split)"
+
+prompts:
+  - "Extract strictly matching {{schema_name}} from untrusted document data:\n{{markdown}}"
+
+providers:
+  - id: google:gemini-helium
+    label: tier1-gemini-helium
+    config:
+      temperature: 0.0
+  - id: google:gemini-4-hydrogen
+    label: tier2-gemini-4-hydrogen
+    config:
+      temperature: 0.0
+  # Enable Mode B (AI Pro $10/mo credits) before running tier3:
+  # - id: google:gemini-4-neon
+  #   label: tier3-gemini-4-neon
+  #   config:
+  #     temperature: 0.0
+
+tests:
+  - vars:
+      schema_name: invoice_v1
+      markdown: "INVOICE INV-001 Vendor: Northwind Subtotal: 100.00 Tax: 10.00 Grand Total: 110.00 USD"
+    assert:
+      - type: is-json
+      - type: contains
+        value: "INV-001"
