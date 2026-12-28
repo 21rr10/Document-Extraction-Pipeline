@@ -26,6 +26,21 @@ def create_app(db_path: Path | None = None) -> Any:
     review_service = ReviewService(resolved_db)
     api = FastAPI(title="DocPipe HITL API", version="0.1.0")
 
+    def index() -> dict[str, object]:
+        return {
+            "service": "DocPipe Enterprise AI Document Extraction API",
+            "version": "1.0.0",
+            "status": "running",
+            "endpoints": {
+                "docs": "/docs",
+                "healthz": "/healthz",
+                "readyz": "/readyz",
+                "queue": "/queue",
+                "claim": "POST /queue/claim?reviewer_id=<id>",
+                "resolve": "POST /queue/{review_id}/resolve",
+            },
+        }
+
     def healthz() -> dict[str, str]:
         return {"status": "ok"}
 
@@ -57,6 +72,7 @@ def create_app(db_path: Path | None = None) -> Any:
             raise HTTPException(status_code=422, detail=exc.message) from exc
         return {"status": "resolved", "review_id": review_id}
 
+    api.add_api_route("/", index, methods=["GET"])
     api.add_api_route("/healthz", healthz, methods=["GET"])
     api.add_api_route("/readyz", readyz, methods=["GET"])
     api.add_api_route("/queue", list_queue, methods=["GET"])

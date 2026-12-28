@@ -1,0 +1,6 @@
+{
+  "projects": {
+    "default": "noble-mote-14flp",
+    "production": "noble-mote-14flp"
+  }
+}
